@@ -10,7 +10,8 @@
 - About (their own «Давайте знайомитися» / «від щирого серця» posts), info pages, 404, favicon + OG image.
 
 ## Next
-- GitHub / Vercel — ask the user (local git only for now).
+- GitHub: github.com/plvn-code/market-vsih-sezoniv (PUBLIC, main, pushed 2026-11-29).
+- Vercel: project market-vsih-sezoniv on the vladgogal account (team vladgogals-projects) → https://market-vsih-sezoniv.vercel.app, deployed by CLI (`vercel --global-config ~/.vercel-crm deploy --prod`). NOT auto-deploying from GitHub: vladgogal has no access to the plvn-code repo (invite GitHub user vladgogal with write access, accept, then `vercel git connect`). Env: NEXT_PUBLIC_SITE_URL set; noindex until launch.
 - Telegram bot for orders (optional): @BotFather → `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`.
 - Domain → `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_ALLOW_INDEXING=true`.
 

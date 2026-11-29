@@ -15,6 +15,7 @@ open -a "Google Chrome" http://localhost:3040
 ~/Desktop/nudes/research/.venv/bin/python -I scripts/build.py   # catalog.py → src/data/products.json + public/images
 ~/Desktop/nudes/research/.venv/bin/python -I scripts/brand.py   # icon.png, apple-icon.png, opengraph-image.jpg
 ```
+Deploy: `vercel --global-config ~/.vercel-crm deploy --prod --yes` (account vladgogal) → https://market-vsih-sezoniv.vercel.app. GitHub: plvn-code/market-vsih-sezoniv (public) — commit and push after each finished task, then deploy (no auto-deploy yet).
 `node_modules` is a symlink to `~/Desktop/nudes/node_modules` (same package.json) — the user's disk is tight.
 
 ## Design
