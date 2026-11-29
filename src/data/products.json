@@ -1,0 +1,5450 @@
+[
+ {
+  "slug": "suit-black-pink-piping",
+  "source": "DgSMus6iDYv",
+  "name": "Лижний костюм чорний з рожевими кантами",
+  "category": "lux",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "w",
+  "condition": "used",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "M"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [
+    [
+     "Рукав",
+     "60 см"
+    ],
+    [
+     "Півобхват грудей",
+     "55 см"
+    ],
+    [
+     "Довжина",
+     "65 см"
+    ]
+   ],
+   "pants": [
+    [
+     "Пояс, півобхват",
+     "40-45 см ( в поясі резинка тягнеться)"
+    ],
+    [
+     "Довжина",
+     "102 см"
+    ]
+   ]
+  },
+  "lead": "Костюм у хорошому стані. Водонепроникний, захищає від холоду та вітру.",
+  "details": [],
+  "photos": [
+   "DgSMus6iDYv_0",
+   "DgSMus6iDYv_1",
+   "DgSMus6iDYv_2",
+   "DgSMus6iDYv_3"
+  ],
+  "date": "2026-11-28",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "suit-azure-star",
+  "source": "DgQ10MqCJPl",
+  "name": "Гірськолижний костюм блакитний із зіркою",
+  "category": "lux",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "w",
+  "condition": "used",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "S"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [
+    [
+     "Рукав",
+     "66 см"
+    ],
+    [
+     "Півобхват грудей",
+     "50 см"
+    ],
+    [
+     "Довжина",
+     "66 см"
+    ]
+   ],
+   "pants": []
+  },
+  "lead": "Гірськолижний костюм. У хорошому б/у стані. Тепла курточка захищає від холоду й вітру та має вентиляційні отвори для комфорту під час катання.",
+  "details": [
+   "У хорошому б/у стані. Тепла курточка захищає від холоду й вітру та має вентиляційні отвори для комфорту під час катання. Матеріал водонепроникний"
+  ],
+  "photos": [
+   "DgQ10MqCJPl_0",
+   "DgQ10MqCJPl_1",
+   "DgQ10MqCJPl_2"
+  ],
+  "date": "2026-11-28",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "pants-floral",
+  "source": "DgQhDXFCJxm",
+  "name": "Лижні штани з квітковим принтом",
+  "category": "outer",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": [
+    [
+     "Довжина",
+     "113 см"
+    ]
+   ]
+  },
+  "lead": "Лижні штани з квітковим принтом. Яскрава модель у ніжному кремовому кольорі з червоними та сірими квітами. Чорні посилені вставки внизу штанин додають практичності й завершують стильний вигляд.",
+  "details": [
+   "Яскрава модель у ніжному кремовому кольорі з червоними та сірими квітами. Чорні посилені вставки внизу штанин додають практичності й завершують стильний вигляд",
+   "Стан — нові"
+  ],
+  "photos": [
+   "DgQhDXFCJxm_0",
+   "DgQhDXFCJxm_1",
+   "DgQhDXFCJxm_2"
+  ],
+  "date": "2026-11-27",
+  "isNew": true,
+  "hit": true
+ },
+ {
+  "slug": "jacket-tenson-white",
+  "source": "DgQamJniNj3",
+  "name": "Куртка Tenson біла з червоним",
+  "category": "outer",
+  "also": [],
+  "gender": "m",
+  "condition": "stock",
+  "brand": "Tenson",
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [
+    [
+     "Півобхват грудей",
+     "75 см"
+    ],
+    [
+     "Довжина",
+     "77 см"
+    ]
+   ],
+   "pants": []
+  },
+  "lead": "Куртка Tenson — стильна та комфортна модель для зимових прогулянок і активного відпочинку.",
+  "details": [],
+  "photos": [
+   "DgQamJniNj3_0",
+   "DgQamJniNj3_1",
+   "DgQamJniNj3_2",
+   "DgQamJniNj3_3"
+  ],
+  "date": "2026-11-27",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "jacket-celsius-check",
+  "source": "DgQITZAiOsv",
+  "name": "Лижна куртка Celsius у сіру клітинку",
+  "category": "outer",
+  "also": [
+   "lux"
+  ],
+  "gender": "m",
+  "condition": "used",
+  "brand": "Celsius",
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [
+    [
+     "Півобхват грудей",
+     "60–61 см"
+    ],
+    [
+     "Довжина",
+     "74 см"
+    ],
+    [
+     "Рукав",
+     "71 см"
+    ]
+   ],
+   "pants": []
+  },
+  "lead": "Лижна куртка Celsius. Стильна сіра куртка в клітинку — чудовий варіант для зимового відпочинку та катання на лижах. Стан 5+ — дуже гарний.",
+  "details": [
+   "Стильна сіра куртка в клітинку — чудовий варіант для зимового відпочинку та катання на лижах",
+   "Стан 5+ — дуже гарний"
+  ],
+  "photos": [
+   "DgQITZAiOsv_0",
+   "DgQITZAiOsv_1",
+   "DgQITZAiOsv_2",
+   "DgQITZAiOsv_3"
+  ],
+  "date": "2026-11-27",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "suit-multicolour-check",
+  "source": "DgPcZDgiGjJ",
+  "name": "Гірськолижний костюм у кольорову клітинку",
+  "category": "lux",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "w",
+  "condition": "used",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "L"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [
+    [
+     "Рукав",
+     "68 см"
+    ],
+    [
+     "Півобхват грудей",
+     "55 см"
+    ],
+    [
+     "Довжина",
+     "71 см"
+    ]
+   ],
+   "pants": [
+    [
+     "Пояс, півобхват",
+     "44 см ( в поясі регулюються)"
+    ],
+    [
+     "Довжина",
+     "108 см"
+    ]
+   ]
+  },
+  "lead": "Костюм у багатокольоровій гамі. Забезпечує тепло, комфорт та має захист від холоду, вологи та вітру.",
+  "details": [
+   "Забезпечує тепло, комфорт та має захист від холоду, вологи та вітру"
+  ],
+  "photos": [
+   "DgPcZDgiGjJ_0",
+   "DgPcZDgiGjJ_1",
+   "DgPcZDgiGjJ_2",
+   "DgPcZDgiGjJ_3"
+  ],
+  "date": "2026-11-27",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "suit-beige-check",
+  "source": "DgPZTtaCPms",
+  "name": "Гірськолижний костюм бежевий у дрібну клітинку",
+  "category": "lux",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "w",
+  "condition": "used",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "S/M"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [
+    [
+     "Рукав",
+     "66 см"
+    ],
+    [
+     "Півобхват грудей",
+     "52 см"
+    ],
+    [
+     "Довжина",
+     "66 см"
+    ]
+   ],
+   "pants": []
+  },
+  "lead": "Костюм у хорошому стані. Водонепроникний, захищає від холоду та вітру. Має вентиляційні отвори.",
+  "details": [],
+  "photos": [
+   "DgPZTtaCPms_0",
+   "DgPZTtaCPms_1",
+   "DgPZTtaCPms_2",
+   "DgPZTtaCPms_3"
+  ],
+  "date": "2026-11-27",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "suit-graphite-s",
+  "source": "DgPQfyziAds",
+  "name": "Лижний костюм графітовий",
+  "category": "lux",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "w",
+  "condition": "used",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "S"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [
+    [
+     "Рукав від горловини",
+     "74 см"
+    ],
+    [
+     "Півобхват грудей",
+     "52 см"
+    ],
+    [
+     "Довжина",
+     "60 см"
+    ]
+   ],
+   "pants": []
+  },
+  "lead": "Костюм у хорошому стані. Водонепроникний, захищає від холоду та вітру. Можна придбати окремо курточку.",
+  "details": [],
+  "photos": [
+   "DgPQfyziAds_0",
+   "DgPQfyziAds_1",
+   "DgPQfyziAds_2",
+   "DgPQfyziAds_3"
+  ],
+  "date": "2026-11-27",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "men-suit-four-colours",
+  "source": "DgOPjcsCGwP",
+  "name": "Чоловічий лижний костюм — 4 кольори",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": null,
+  "price": 5500,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Чоловічий лижний костюм — гаряча новинка. Стильний образ для активного відпочинку та зимових прогулянок. Доступний у 4 кольорах.",
+  "details": [
+   "Стильний образ для активного відпочинку та зимових прогулянок",
+   "Доступний у 4 кольорах"
+  ],
+  "photos": [
+   "DgOPjcsCGwP_0",
+   "DgOPjcsCGwP_1",
+   "DgOPjcsCGwP_2",
+   "DgOPjcsCGwP_3"
+  ],
+  "date": "2026-11-27",
+  "isNew": true,
+  "hit": true
+ },
+ {
+  "slug": "suit-red-s-m",
+  "source": "DgMWHr5iJie",
+  "name": "Лижний костюм червоний",
+  "category": "lux",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "w",
+  "condition": "used",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "S/M"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Костюм у хорошому стані. Водонепроникний, захищає від холоду та вітру. Зручний для гірськолижного відпочинку.",
+  "details": [],
+  "photos": [
+   "DgMWHr5iJie_0",
+   "DgMWHr5iJie_1",
+   "DgMWHr5iJie_2"
+  ],
+  "date": "2026-11-26",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "suit-black-azure-pants",
+  "source": "DgKdmKKCI2a",
+  "name": "Лижний костюм чорний з блакитними штанами",
+  "category": "lux",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "w",
+  "condition": "used",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "S/M"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [
+    [
+     "Рукав",
+     "62 см"
+    ],
+    [
+     "Довжина",
+     "63 см"
+    ],
+    [
+     "Півобхват грудей",
+     "52 см"
+    ]
+   ],
+   "pants": [
+    [
+     "Пояс, півобхват",
+     "40 см ( в поясі регулюються)"
+    ],
+    [
+     "Довжина",
+     "106 см"
+    ]
+   ]
+  },
+  "lead": "Костюм у хорошому стані.Вітрозахисний та водовідштовхувальний.",
+  "details": [],
+  "photos": [
+   "DgKdmKKCI2a_0",
+   "DgKdmKKCI2a_1",
+   "DgKdmKKCI2a_2"
+  ],
+  "date": "2026-11-25",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "suit-neon-lemon",
+  "source": "DgKW5eNCBaL",
+  "name": "Лижний костюм неоново-лимонний",
+  "category": "lux",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "w",
+  "condition": "used",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "S/M"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [
+    [
+     "Рукав від горловини",
+     "75 см"
+    ],
+    [
+     "Півобхват грудей",
+     "55 см"
+    ],
+    [
+     "Довжина",
+     "64 см"
+    ]
+   ],
+   "pants": []
+  },
+  "lead": "Костюм у хорошому стані. Водонепроникний, захищає від холоду та вітру, зручний, має вентиляційні отвори.",
+  "details": [],
+  "photos": [
+   "DgKW5eNCBaL_0",
+   "DgKW5eNCBaL_1",
+   "DgKW5eNCBaL_2",
+   "DgKW5eNCBaL_3"
+  ],
+  "date": "2026-11-25",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "jacket-mountain-warehouse",
+  "source": "DgFkcECiFQb",
+  "name": "Куртка Mountain Warehouse молочна",
+  "category": "outer",
+  "also": [
+   "lux"
+  ],
+  "gender": "w",
+  "condition": "stock",
+  "brand": "Mountain Warehouse",
+  "price": null,
+  "sizes": [
+   "EU 40"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [
+    [
+     "Півобхват грудей",
+     "52–53 см"
+    ],
+    [
+     "Півобхват талії",
+     "49–50 см"
+    ],
+    [
+     "По низу",
+     "58 см"
+    ],
+    [
+     "Рукав",
+     "66 см"
+    ],
+    [
+     "Довжина куртки",
+     "68 см"
+    ]
+   ],
+   "pants": []
+  },
+  "lead": "Стокова куртка Mountain Warehouse Snow. Стильна й тепла — можна носити окремо або підібрати до неї штани, щоб зібрати повноцінний костюм. Розмір на бірці — EU 40.",
+  "details": [
+   "Стильна й тепла — можна носити окремо або підібрати до неї штани, щоб зібрати повноцінний костюм"
+  ],
+  "photos": [
+   "DgFkcECiFQb_0",
+   "DgFkcECiFQb_1",
+   "DgFkcECiFQb_2",
+   "DgFkcECiFQb_3",
+   "DgFkcECiFQb_4"
+  ],
+  "date": "2026-11-23",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "men-suit-olive",
+  "source": "DgD4cXriPXk",
+  "name": "Чоловічий лижний костюм оливковий",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "ХІТ СЕЗОНУ — стильний лижний костюм. Ефектна оливкова куртка з капюшоном і чорними блискавками — у комплекті з чорними штанами Усередині — тепла підкладка з яскравими деталями Практичний образ для зимових прогулянок і відпочинку в горах.",
+  "details": [
+   "Ефектна оливкова куртка з капюшоном і чорними блискавками — у комплекті з чорними штанами Усередині — тепла підкладка з яскравими деталями Практичний образ для зимових прогулянок і відпочинку в горах"
+  ],
+  "photos": [
+   "DgD4cXriPXk_0",
+   "DgD4cXriPXk_1",
+   "DgD4cXriPXk_2",
+   "DgD4cXriPXk_3"
+  ],
+  "date": "2026-11-23",
+  "isNew": true,
+  "hit": true
+ },
+ {
+  "slug": "unisex-jacket-milk",
+  "source": "DgDV8o1iAjn",
+  "name": "Куртка унісекс молочна з контрастом",
+  "category": "suits-w",
+  "also": [
+   "suits-m"
+  ],
+  "gender": "u",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стильна куртка для нього і для неї Капюшон, зручні кишені на блискавках і ефектні контрастні деталі — практичний вибір для зимових прогулянок та активного відпочинку.",
+  "details": [
+   "Стильна куртка для нього і для неї Капюшон, зручні кишені на блискавках і ефектні контрастні деталі — практичний вибір для зимових прогулянок та активного відпочинку"
+  ],
+  "photos": [
+   "DgDV8o1iAjn_0",
+   "DgDV8o1iAjn_1",
+   "DgDV8o1iAjn_2",
+   "DgDV8o1iAjn_3",
+   "DgDV8o1iAjn_4",
+   "DgDV8o1iAjn_5",
+   "DgDV8o1iAjn_6"
+  ],
+  "date": "2026-11-22",
+  "isNew": true,
+  "hit": false
+ },
+ {
+  "slug": "men-suit-graphite",
+  "source": "DgDUoKWCL_D",
+  "name": "Чоловічий лижний костюм графітовий",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стильний чоловічий костюм для зимових пригод Куртка з капюшоном і зручними кишенями, практичні штани — комфортний образ для активного відпочинку та щодня.",
+  "details": [
+   "Стильний чоловічий костюм для зимових пригод Куртка з капюшоном і зручними кишенями, практичні штани — комфортний образ для активного відпочинку та щодня"
+  ],
+  "photos": [
+   "DgDUoKWCL_D_0",
+   "DgDUoKWCL_D_1",
+   "DgDUoKWCL_D_2",
+   "DgDUoKWCL_D_3"
+  ],
+  "date": "2026-11-22",
+  "isNew": true,
+  "hit": false
+ },
+ {
+  "slug": "couple-black-ivory",
+  "source": "DgDGIx_iP0t",
+  "name": "Парні костюми — чорний і айворі",
+  "category": "suits-w",
+  "also": [
+   "suits-m"
+  ],
+  "gender": "u",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Чоловічий чорний та жіночий айворі лижні костюми — разом виглядають вау, а можна обрати кожен окремо! Стиль, комфорт і зимовий настрій в одному образі.",
+  "details": [
+   "Чоловічий чорний та жіночий айворі лижні костюми — разом виглядають вау, а можна обрати кожен окремо! Стиль, комфорт і зимовий настрій в одному образі"
+  ],
+  "photos": [
+   "DgDGIx_iP0t_0",
+   "DgDGIx_iP0t_1",
+   "DgDGIx_iP0t_2",
+   "DgDGIx_iP0t_3",
+   "DgDGIx_iP0t_4",
+   "DgDGIx_iP0t_5",
+   "DgDGIx_iP0t_6",
+   "DgDGIx_iP0t_7",
+   "DgDGIx_iP0t_8",
+   "DgDGIx_iP0t_9",
+   "DgDGIx_iP0t_10"
+  ],
+  "date": "2026-11-22",
+  "isNew": true,
+  "hit": true
+ },
+ {
+  "slug": "women-suit-ivory",
+  "source": "DgDBPc7iBCB",
+  "name": "Жіночий лижний костюм айворі",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стильний жіночий костюм для яскравих зимових образів Комфортний, практичний і ефектний — увага гарантована.",
+  "details": [
+   "Стильний жіночий костюм для яскравих зимових образів Комфортний, практичний і ефектний — увага гарантована"
+  ],
+  "photos": [
+   "DgDBPc7iBCB_0",
+   "DgDBPc7iBCB_1",
+   "DgDBPc7iBCB_2",
+   "DgDBPc7iBCB_3",
+   "DgDBPc7iBCB_4",
+   "DgDBPc7iBCB_5"
+  ],
+  "date": "2026-11-22",
+  "isNew": true,
+  "hit": true
+ },
+ {
+  "slug": "jacket-push-ball-stripes",
+  "source": "DgC7sToCLcH",
+  "name": "Куртка Push Ball у райдужну смугу",
+  "category": "outer",
+  "also": [
+   "lux"
+  ],
+  "gender": "w",
+  "condition": "stock",
+  "brand": "Push Ball",
+  "price": null,
+  "sizes": [
+   "S/M"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Яскрава лижна курточка Push Ball — нова, сток, з біркою.",
+  "details": [],
+  "photos": [
+   "DgC7sToCLcH_0",
+   "DgC7sToCLcH_1",
+   "DgC7sToCLcH_2",
+   "DgC7sToCLcH_3",
+   "DgC7sToCLcH_4",
+   "DgC7sToCLcH_5",
+   "DgC7sToCLcH_6"
+  ],
+  "date": "2026-11-22",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "jacket-red-unisex",
+  "source": "DgC6G8HiC-N",
+  "name": "Лижна куртка червона",
+  "category": "outer",
+  "also": [],
+  "gender": "u",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "M/L"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Яскрава лижна куртка для стильного зимового образу. Підійде жінці або чоловікові. Універсальна посадка.",
+  "details": [
+   "Підійде жінці або чоловікові"
+  ],
+  "photos": [
+   "DgC6G8HiC-N_0",
+   "DgC6G8HiC-N_1",
+   "DgC6G8HiC-N_2",
+   "DgC6G8HiC-N_3",
+   "DgC6G8HiC-N_4"
+  ],
+  "date": "2026-11-22",
+  "isNew": true,
+  "hit": false
+ },
+ {
+  "slug": "jacket-quiksilver-camo",
+  "source": "DgC1K9LCBjj",
+  "name": "Куртка Quiksilver камуфляж",
+  "category": "outer",
+  "also": [
+   "lux"
+  ],
+  "gender": "m",
+  "condition": "stock",
+  "brand": "Quiksilver",
+  "price": null,
+  "sizes": [
+   "L/XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стокова куртка Quiksilver. Стан — нової речі.",
+  "details": [
+   "Стан — нової речі"
+  ],
+  "photos": [
+   "DgC1K9LCBjj_0",
+   "DgC1K9LCBjj_1",
+   "DgC1K9LCBjj_2",
+   "DgC1K9LCBjj_3",
+   "DgC1K9LCBjj_4",
+   "DgC1K9LCBjj_5"
+  ],
+  "date": "2026-11-22",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "jacket-columbia-sky",
+  "source": "DgCyZkqCKFq",
+  "name": "Лижна куртка Columbia блакитна",
+  "category": "outer",
+  "also": [
+   "lux"
+  ],
+  "gender": "w",
+  "condition": "stock",
+  "brand": "Columbia",
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стокова лижна куртка Columbia. Затишна флісова підкладка, капюшон і зручні кишені — комфортно та стильно для зимових прогулянок і гір.",
+  "details": [
+   "Затишна флісова підкладка, капюшон і зручні кишені — комфортно та стильно для зимових прогулянок і гір"
+  ],
+  "photos": [
+   "DgCyZkqCKFq_0",
+   "DgCyZkqCKFq_1",
+   "DgCyZkqCKFq_2",
+   "DgCyZkqCKFq_3",
+   "DgCyZkqCKFq_4"
+  ],
+  "date": "2026-11-22",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "suit-fuchsia-print",
+  "source": "DgClpmiiJI_",
+  "name": "Лижний костюм фуксія з принтом",
+  "category": "lux",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "w",
+  "condition": "used",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "S"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [
+    [
+     "Рукав",
+     "60 см"
+    ],
+    [
+     "Півобхват грудей",
+     "50 см"
+    ],
+    [
+     "Довжина",
+     "62 см"
+    ],
+    [
+     "Довжина",
+     "103 см"
+    ]
+   ],
+   "pants": [
+    [
+     "Пояс, півобхват",
+     "38-39 см"
+    ]
+   ]
+  },
+  "lead": "Костюм у хорошому стані.Захищає від холоду та вітру , водонепроникний, має вентиляційні отвори, дуже зручний.",
+  "details": [],
+  "photos": [
+   "DgClpmiiJI__0",
+   "DgClpmiiJI__1",
+   "DgClpmiiJI__2",
+   "DgClpmiiJI__3",
+   "DgClpmiiJI__4"
+  ],
+  "date": "2026-11-22",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "men-suit-grey-black",
+  "source": "DgBZbmLiILh",
+  "name": "Чоловічий костюм сірий з чорними штанами",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "ХІТ СЕЗОНУ — чоловічий лижний костюм. Стильна сіра куртка та чорні штани — ефектний образ для гір і зимового відпочинку. Зручний крій, капюшон і практичні кишені.",
+  "details": [
+   "Стильна сіра куртка та чорні штани — ефектний образ для гір і зимового відпочинку",
+   "Зручний крій, капюшон і практичні кишені"
+  ],
+  "photos": [
+   "DgBZbmLiILh_0",
+   "DgBZbmLiILh_1",
+   "DgBZbmLiILh_2"
+  ],
+  "date": "2026-11-22",
+  "isNew": true,
+  "hit": false
+ },
+ {
+  "slug": "suit-black-quilted",
+  "source": "DgBWhQKCAri",
+  "name": "Лижний костюм чорний",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "НОВИНКА — СТИЛЬНИЙ ЛИЖНИЙ КОСТЮМ ДЛЯ ЯСКРАВИХ ЗИМОВИХ ПРИГОД. Зручна куртка з капюшоном і функціональними кишенями та штани для комфортного руху на схилі.",
+  "details": [
+   "Зручна куртка з капюшоном і функціональними кишенями та штани для комфортного руху на схилі",
+   "Штани підбираємо індивідуально за зростом та обхватом стегон"
+  ],
+  "photos": [
+   "DgBWhQKCAri_0",
+   "DgBWhQKCAri_1",
+   "DgBWhQKCAri_2",
+   "DgBWhQKCAri_3",
+   "DgBWhQKCAri_4",
+   "DgBWhQKCAri_5"
+  ],
+  "date": "2026-11-22",
+  "isNew": true,
+  "hit": false
+ },
+ {
+  "slug": "men-suit-beige-membrane",
+  "source": "DgBULeTCFCV",
+  "name": "Чоловічий костюм бежевий, мембрана 20 000",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Чоловічий лижний костюм із мембраною 20 000 — для комфорту на схилі та під час зимових прогулянок Куртка з капюшоном і зручними кишенями, штани для свободи рухів.",
+  "details": [
+   "Чоловічий лижний костюм із мембраною 20 000 — для комфорту на схилі та під час зимових прогулянок Куртка з капюшоном і зручними кишенями, штани для свободи рухів"
+  ],
+  "photos": [
+   "DgBULeTCFCV_2",
+   "DgBULeTCFCV_0",
+   "DgBULeTCFCV_1",
+   "DgBULeTCFCV_3"
+  ],
+  "date": "2026-11-22",
+  "isNew": true,
+  "hit": true
+ },
+ {
+  "slug": "akasaka-violet",
+  "source": "DgBS6sTCD4U",
+  "name": "Жіночий комплект SNOW AKASAKA фіолетовий",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": "SNOW AKASAKA",
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Жіночий лижний комплект SNOW AKASAKA — ефектний образ, який підкорює з першого погляду Виразний принт, стильні деталі й продуманий дизайн для яскравих виходів на схил.",
+  "details": [],
+  "photos": [
+   "DgBS6sTCD4U_0",
+   "DgBS6sTCD4U_1",
+   "DgBS6sTCD4U_2",
+   "DgBS6sTCD4U_3"
+  ],
+  "date": "2026-11-22",
+  "isNew": true,
+  "hit": false
+ },
+ {
+  "slug": "women-set-ivory-quilt",
+  "source": "DgBP_iIiNCw",
+  "name": "Жіночий лижний комплект айворі",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стильний лижний комплект для яскравих образів на схилі Комфорт, який хочеться вдягати знову і знову.",
+  "details": [
+   "Стильний лижний комплект для яскравих образів на схилі Комфорт, який хочеться вдягати знову і знову"
+  ],
+  "photos": [
+   "DgBP_iIiNCw_0",
+   "DgBP_iIiNCw_1",
+   "DgBP_iIiNCw_2",
+   "DgBP_iIiNCw_3",
+   "DgBP_iIiNCw_4",
+   "DgBP_iIiNCw_5"
+  ],
+  "date": "2026-11-21",
+  "isNew": true,
+  "hit": false
+ },
+ {
+  "slug": "suit-graphite-pink",
+  "source": "DgAXQOvCGVa",
+  "name": "Лижний костюм графіт з рожевим",
+  "category": "lux",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "w",
+  "condition": "used",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "S"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [
+    [
+     "Рукав",
+     "62 см"
+    ],
+    [
+     "Півобхват грудей",
+     "50 см"
+    ],
+    [
+     "Довжина",
+     "64 см"
+    ]
+   ],
+   "pants": []
+  },
+  "lead": "Костюм у хорошому стані. Водонепроникний, захищає від вітру та холоду.",
+  "details": [],
+  "photos": [
+   "DgAXQOvCGVa_0",
+   "DgAXQOvCGVa_1",
+   "DgAXQOvCGVa_2"
+  ],
+  "date": "2026-11-21",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "jacket-lavender-contrast",
+  "source": "Df_w55wiPbc",
+  "name": "Лавандовий костюм з контрастною курткою",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Яскравий образ для зимових пригод. Лавандова куртка з контрастними деталями та чорні штани — стильне поєднання, яке точно привертає увагу Куртка з капюшоном, зручними кишенями й високим коміром.",
+  "details": [
+   "Лавандова куртка з контрастними деталями та чорні штани — стильне поєднання, яке точно привертає увагу Куртка з капюшоном, зручними кишенями й високим коміром"
+  ],
+  "photos": [
+   "Df_w55wiPbc_0",
+   "Df_w55wiPbc_1",
+   "Df_w55wiPbc_2",
+   "Df_w55wiPbc_3",
+   "Df_w55wiPbc_4"
+  ],
+  "date": "2026-11-21",
+  "isNew": true,
+  "hit": false
+ },
+ {
+  "slug": "men-suit-cobalt",
+  "source": "Df-1EhXiOkQ",
+  "name": "Чоловічий лижний костюм синій",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Яскравий синій, контрастні чорні вставки — образ, який підкорює схил з першого погляду. Стильний, мужній і готовий до зимових пригод.",
+  "details": [
+   "Яскравий синій, контрастні чорні вставки — образ, який підкорює схил з першого погляду",
+   "Стильний, мужній і готовий до зимових пригод"
+  ],
+  "photos": [
+   "Df-1EhXiOkQ_0",
+   "Df-1EhXiOkQ_1",
+   "Df-1EhXiOkQ_2",
+   "Df-1EhXiOkQ_3",
+   "Df-1EhXiOkQ_4",
+   "Df-1EhXiOkQ_5"
+  ],
+  "date": "2026-11-21",
+  "isNew": true,
+  "hit": true
+ },
+ {
+  "slug": "set-turquoise-pink",
+  "source": "Df-y1uXCDBa",
+  "name": "Лижний комплект бірюзово-рожевий",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Бірюзово-рожева куртка й чорні штани — ефектне поєднання, яке точно помітять на схилі! Стильний крій, зручний капюшон і виразні деталі для зимових пригод.",
+  "details": [
+   "Бірюзово-рожева куртка й чорні штани — ефектне поєднання, яке точно помітять на схилі! Стильний крій, зручний капюшон і виразні деталі для зимових пригод"
+  ],
+  "photos": [
+   "Df-y1uXCDBa_0",
+   "Df-y1uXCDBa_1",
+   "Df-y1uXCDBa_2",
+   "Df-y1uXCDBa_3",
+   "Df-y1uXCDBa_4",
+   "Df-y1uXCDBa_5"
+  ],
+  "date": "2026-11-21",
+  "isNew": true,
+  "hit": false
+ },
+ {
+  "slug": "akasaka-anorak-neon",
+  "source": "Df-wLk0CB0U",
+  "name": "Анорак SNOW AKASAKA графіт з неоном",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "SNOW AKASAKA",
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стильний анорак у графітово-чорних кольорах із неоновими вставками Капюшон, зручна кишеня-кенгуру та виразний логотип AKASAKA — деталі, які одразу привертають увагу. Образ для тих, хто хоче виглядати яскраво на схилі й почуватися впевнено всюди.",
+  "details": [
+   "Стильний анорак у графітово-чорних кольорах із неоновими вставками Капюшон, зручна кишеня-кенгуру та виразний логотип AKASAKA — деталі, які одразу привертають увагу",
+   "Образ для тих, хто хоче виглядати яскраво на схилі й почуватися впевнено всюди"
+  ],
+  "photos": [
+   "Df-wLk0CB0U_0",
+   "Df-wLk0CB0U_1",
+   "Df-wLk0CB0U_2",
+   "Df-wLk0CB0U_3",
+   "Df-wLk0CB0U_4"
+  ],
+  "date": "2026-11-21",
+  "isNew": true,
+  "hit": false
+ },
+ {
+  "slug": "women-suit-lavender",
+  "source": "Df-t-IIEd4J",
+  "name": "Лавандовий лижний костюм",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стильна куртка з капюшоном. Чорні штани з підтяжками. Яскраві деталі та зручні кишені.",
+  "details": [
+   "Стильна куртка з капюшоном",
+   "Чорні штани з підтяжками",
+   "Яскраві деталі та зручні кишені"
+  ],
+  "photos": [
+   "Df-t-IIEd4J_0",
+   "Df-t-IIEd4J_1",
+   "Df-t-IIEd4J_2",
+   "Df-t-IIEd4J_3",
+   "Df-t-IIEd4J_4",
+   "Df-t-IIEd4J_5"
+  ],
+  "date": "2026-11-21",
+  "isNew": true,
+  "hit": true
+ },
+ {
+  "slug": "suit-ethno-fuchsia",
+  "source": "Df9pyXZCG_U",
+  "name": "Лижний костюм з орнаментом",
+  "category": "lux",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "w",
+  "condition": "used",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "S/M"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [
+    [
+     "Рукав",
+     "66 см"
+    ],
+    [
+     "Півобхват грудей",
+     "52 см"
+    ],
+    [
+     "Довжина",
+     "68 см"
+    ]
+   ],
+   "pants": []
+  },
+  "lead": "Костюм у хорошому стані. Захищає від вітру та холоду, водонепроникний.",
+  "details": [],
+  "photos": [
+   "Df9pyXZCG_U_0",
+   "Df9pyXZCG_U_1",
+   "Df9pyXZCG_U_2",
+   "Df9pyXZCG_U_3",
+   "Df9pyXZCG_U_4"
+  ],
+  "date": "2026-11-20",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "women-suit-three-colours",
+  "source": "Df9O63uCFEK",
+  "name": "Жіночий костюм — чорний, льодово-блакитний, сливовий",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": true,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стильні жіночі лижні костюми, у яких ти точно будеш у центрі уваги Обирай свій яскравий образ для зимових пригод — чорний , льодово-блакитний чи сливово-білий.",
+  "details": [],
+  "photos": [
+   "Df9O63uCFEK_2",
+   "Df9O63uCFEK_0",
+   "Df9O63uCFEK_1",
+   "Df9O63uCFEK_3",
+   "Df9O63uCFEK_4",
+   "Df9O63uCFEK_5",
+   "Df9O63uCFEK_6",
+   "Df9O63uCFEK_7",
+   "Df9O63uCFEK_8",
+   "Df9O63uCFEK_9",
+   "Df9O63uCFEK_10",
+   "Df9O63uCFEK_11",
+   "Df9O63uCFEK_12",
+   "Df9O63uCFEK_13",
+   "Df9O63uCFEK_14",
+   "Df9O63uCFEK_15",
+   "Df9O63uCFEK_16",
+   "Df9O63uCFEK_17",
+   "Df9O63uCFEK_18",
+   "Df9O63uCFEK_19"
+  ],
+  "date": "2026-11-20",
+  "isNew": true,
+  "hit": true
+ },
+ {
+  "slug": "jacket-colour-print",
+  "source": "Df8bdPcCEqw",
+  "name": "Костюм з курткою в кольоровий принт",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Яскравий лижний образ, який точно привертає увагу! Куртка з кольоровим принтом і чорні штани — стильне поєднання для зимових пригод.",
+  "details": [],
+  "photos": [
+   "Df8bdPcCEqw_0",
+   "Df8bdPcCEqw_1",
+   "Df8bdPcCEqw_2"
+  ],
+  "date": "2026-11-20",
+  "isNew": true,
+  "hit": false
+ },
+ {
+  "slug": "women-suit-pink",
+  "source": "Df8VnJaiBpB",
+  "name": "Рожевий лижний костюм",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Рожевий, що підкорює з першого погляду. Ефектна куртка з чорними деталями + класичні чорні штани — образ, який запалить на схилі.",
+  "details": [
+   "Ефектна куртка з чорними деталями + класичні чорні штани — образ, який запалить на схилі"
+  ],
+  "photos": [
+   "Df8VnJaiBpB_0",
+   "Df8VnJaiBpB_1",
+   "Df8VnJaiBpB_2",
+   "Df8VnJaiBpB_3",
+   "Df8VnJaiBpB_4",
+   "Df8VnJaiBpB_5"
+  ],
+  "date": "2026-11-20",
+  "isNew": true,
+  "hit": true
+ },
+ {
+  "slug": "women-suit-black-cream",
+  "source": "Df8Ud0AiOVg",
+  "name": "Чорний костюм з кремовими акцентами",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "У цьому костюмі ти запалиш навіть на морозі. Чорний total look, кремові акценти й ефектні деталі — увага на схилі гарантована.",
+  "details": [
+   "Чорний total look, кремові акценти й ефектні деталі — увага на схилі гарантована"
+  ],
+  "photos": [
+   "Df8Ud0AiOVg_0",
+   "Df8Ud0AiOVg_1",
+   "Df8Ud0AiOVg_2",
+   "Df8Ud0AiOVg_3",
+   "Df8Ud0AiOVg_4",
+   "Df8Ud0AiOVg_5",
+   "Df8Ud0AiOVg_6",
+   "Df8Ud0AiOVg_7",
+   "Df8Ud0AiOVg_8",
+   "Df8Ud0AiOVg_9"
+  ],
+  "date": "2026-11-20",
+  "isNew": true,
+  "hit": true
+ },
+ {
+  "slug": "women-suit-bright-print",
+  "source": "Df8PeuFCIHb",
+  "name": "Жіночий костюм з яскравим принтом",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": true,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Жіночий лижний костюм, який неможливо не помітити! Стильний принт, ефектне поєднання кольорів та ідеальний образ для зимових пригод.",
+  "details": [
+   "Жіночий лижний костюм, який неможливо не помітити! Стильний принт, ефектне поєднання кольорів та ідеальний образ для зимових пригод"
+  ],
+  "photos": [
+   "Df8PeuFCIHb_0",
+   "Df8PeuFCIHb_1",
+   "Df8PeuFCIHb_2",
+   "Df8PeuFCIHb_3",
+   "Df8PeuFCIHb_4",
+   "Df8PeuFCIHb_5"
+  ],
+  "date": "2026-11-20",
+  "isNew": true,
+  "hit": false
+ },
+ {
+  "slug": "couple-black-white",
+  "source": "Df8OtHKCPGO",
+  "name": "Парні костюми чорно-білі",
+  "category": "suits-m",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "u",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Один стиль — два неперевершені образи. Стильне поєднання чорного та білого. Чоловіча та жіноча моделі.",
+  "details": [
+   "Один стиль — два неперевершені образи",
+   "Стильне поєднання чорного та білого",
+   "Чоловіча та жіноча моделі",
+   "Функціональні кишені та продумані деталі",
+   "Комфорт, свобода рухів та стиль на гірськолижних схилах",
+   "Для пар, які люблять виглядати стильно разом"
+  ],
+  "photos": [
+   "Df8OtHKCPGO_3",
+   "Df8OtHKCPGO_0",
+   "Df8OtHKCPGO_1",
+   "Df8OtHKCPGO_2",
+   "Df8OtHKCPGO_4",
+   "Df8OtHKCPGO_5"
+  ],
+  "date": "2026-11-20",
+  "isNew": true,
+  "hit": false
+ },
+ {
+  "slug": "women-suit-black-milk",
+  "source": "Df5svUpiOEW",
+  "name": "Жіночий костюм чорний з молочними вставками",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стиль, комфорт і розкіш в одному образі. Цей чорний костюм із контрастними молочними деталями — справжня знахідка для тих, хто хоче виглядати ефектно навіть на гірськолижному курорті. Стильна куртка з капюшоном.",
+  "details": [
+   "Стиль, комфорт і розкіш в одному образі",
+   "Цей чорний костюм із контрастними молочними деталями — справжня знахідка для тих, хто хоче виглядати ефектно навіть на гірськолижному курорті",
+   "Стильна куртка з капюшоном",
+   "Оригінальні декоративні вставки",
+   "Функціональні кишені та блискавки",
+   "Зручні штани на підтяжках",
+   "Стильний крій та продумані деталі",
+   "Для активного відпочинку, катання на лижах та зимових подорожей",
+   "Не просто зимовий одяг — образ, який привертає погляди"
+  ],
+  "photos": [
+   "Df5svUpiOEW_1",
+   "Df5svUpiOEW_0",
+   "Df5svUpiOEW_2",
+   "Df5svUpiOEW_3"
+  ],
+  "date": "2026-11-19",
+  "isNew": true,
+  "hit": false
+ },
+ {
+  "slug": "sagesse-graphite",
+  "source": "Df5cYlSiIce",
+  "name": "Чоловічий костюм SAGESSE графіт і сірий",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "SAGESSE",
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стильний, технологічний та максимально функціональний комплект для зимових пригод. Куртка у стильному поєднанні графітового та сірого кольорів. Чорні штани з регульованими підтяжками.",
+  "details": [
+   "Стильний, технологічний та максимально функціональний комплект для зимових пригод",
+   "Куртка у стильному поєднанні графітового та сірого кольорів",
+   "Чорні штани з регульованими підтяжками",
+   "Водонепроникна мембранна тканина",
+   "Захист від вітру та вологи",
+   "Тепла внутрішня підкладка",
+   "Функціональні кишені на блискавках",
+   "Регульовані манжети та зручна посадка",
+   "Якісна фурнітура та продумані деталі"
+  ],
+  "photos": [
+   "Df5cYlSiIce_2",
+   "Df5cYlSiIce_0",
+   "Df5cYlSiIce_1",
+   "Df5cYlSiIce_3"
+  ],
+  "date": "2026-11-18",
+  "isNew": true,
+  "hit": false
+ },
+ {
+  "slug": "sagesse-two-tone",
+  "source": "Df5bUK-CGIv",
+  "name": "Чоловічий костюм SAGESSE двоколірний",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "SAGESSE",
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стиль, комфорт і функціональність в одній моделі. Стильна двоколірна куртка з капюшоном. Тепла технологічна підкладка.",
+  "details": [
+   "Стиль, комфорт і функціональність в одній моделі",
+   "Стильна двоколірна куртка з капюшоном",
+   "Тепла технологічна підкладка",
+   "Вентиляційні блискавки",
+   "Функціональні кишені на блискавках",
+   "Регульовані манжети",
+   "Лижні штани з підтяжками",
+   "Продумані деталі та якісна фурнітура",
+   "Чудовий вибір для лиж, сноуборду та активного зимового відпочинку"
+  ],
+  "photos": [
+   "Df5bUK-CGIv_3",
+   "Df5bUK-CGIv_0",
+   "Df5bUK-CGIv_1",
+   "Df5bUK-CGIv_2",
+   "Df5bUK-CGIv_4",
+   "Df5bUK-CGIv_5"
+  ],
+  "date": "2026-11-18",
+  "isNew": true,
+  "hit": false
+ },
+ {
+  "slug": "suit-brunotti-check",
+  "source": "Df4lk4AoxSe",
+  "name": "Костюм Brunotti у клітинку",
+  "category": "lux",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "w",
+  "condition": "used",
+  "brand": "Brunotti",
+  "price": null,
+  "sizes": [
+   "S/M"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [
+    [
+     "Рукав",
+     "63 см"
+    ],
+    [
+     "Довжина",
+     "64 см"
+    ],
+    [
+     "Півобхват грудей",
+     "52 см"
+    ]
+   ],
+   "pants": [
+    [
+     "Пояс, півобхват",
+     "41 см (в поясі регулюються)"
+    ],
+    [
+     "Довжина",
+     "104 см"
+    ]
+   ]
+  },
+  "lead": "Гірськолижний костюм фірми Brunotti (Нідерланди) у відмінному стані. Забезпечує найефективніший захист від будь-яких погодних умов. Курточка і штани мають вентиляційні отвори, виготовлені з якісних матеріалів.",
+  "details": [],
+  "photos": [
+   "Df4lk4AoxSe_0"
+  ],
+  "date": "2026-11-18",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "plus-suit-green-used",
+  "source": "Df4lNstCMJ_",
+  "name": "Гірськолижний костюм батал зелений",
+  "category": "lux",
+  "also": [
+   "plus"
+  ],
+  "gender": "w",
+  "condition": "used",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [
+    [
+     "Рукав від плеча",
+     "69 см"
+    ],
+    [
+     "Півобхват грудей",
+     "67 см"
+    ],
+    [
+     "Довжина",
+     "77 см"
+    ]
+   ],
+   "pants": []
+  },
+  "lead": "Гірськолижний костюм батал. Костюм у відмінному стані, штани зовсім нові , мають підтяжки. Має захист від холоду та вітру, водонепроникний.",
+  "details": [
+   "Костюм у відмінному стані, штани зовсім нові , мають підтяжки. Має захист від холоду та вітру, водонепроникний"
+  ],
+  "photos": [
+   "Df4lNstCMJ__0",
+   "Df4lNstCMJ__1",
+   "Df4lNstCMJ__2",
+   "Df4lNstCMJ__3"
+  ],
+  "date": "2026-11-18",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "suit-white-graphic",
+  "source": "Df4kBS7CBnN",
+  "name": "Лижний костюм білий з графікою",
+  "category": "lux",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "w",
+  "condition": "used",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "M/L"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [
+    [
+     "Рукав від горловини",
+     "74 см"
+    ],
+    [
+     "Півобхват грудей",
+     "57-58 см"
+    ],
+    [
+     "Довжина",
+     "68 см"
+    ]
+   ],
+   "pants": []
+  },
+  "lead": "Костюм у хорошому стані .Легкий та зручний, не сковує рухи. Захищає від холоду, вітру та вологи.",
+  "details": [],
+  "photos": [
+   "Df4kBS7CBnN_0",
+   "Df4kBS7CBnN_1",
+   "Df4kBS7CBnN_2",
+   "Df4kBS7CBnN_3"
+  ],
+  "date": "2026-11-18",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "women-suit-black-fuchsia-belt",
+  "source": "Df32aZhiMCv",
+  "name": "Жіночий костюм чорний з фуксією, з поясом",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Жіночий лижний костюм, який закохує з першого погляду! Стильний дизайн, ефектні деталі та комфорт у кожному русі. Обирай свій ідеальний зимовий образ.",
+  "details": [
+   "Жіночий лижний костюм, який закохує з першого погляду! Стильний дизайн, ефектні деталі та комфорт у кожному русі"
+  ],
+  "photos": [
+   "Df32aZhiMCv_0",
+   "Df32aZhiMCv_1",
+   "Df32aZhiMCv_2",
+   "Df32aZhiMCv_3",
+   "Df32aZhiMCv_4",
+   "Df32aZhiMCv_5",
+   "Df32aZhiMCv_6",
+   "Df32aZhiMCv_7",
+   "Df32aZhiMCv_8"
+  ],
+  "date": "2026-11-18",
+  "isNew": true,
+  "hit": true
+ },
+ {
+  "slug": "suit-graphite-raspberry",
+  "source": "Dfro1H1CMRv",
+  "name": "Гірськолижний костюм графіт з малиновим",
+  "category": "lux",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "w",
+  "condition": "used",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "M/L"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [
+    [
+     "Рукав",
+     "65 см"
+    ],
+    [
+     "Півобхват грудей",
+     "55 см"
+    ],
+    [
+     "Довжина",
+     "65 см"
+    ]
+   ],
+   "pants": []
+  },
+  "lead": "Костюм у відмінному стані. Забезпечує водонепроникність, захищає від вітру та холоду. Має вентиляційні отвори.",
+  "details": [],
+  "photos": [
+   "Dfro1H1CMRv_0",
+   "Dfro1H1CMRv_1",
+   "Dfro1H1CMRv_2",
+   "Dfro1H1CMRv_3",
+   "Dfro1H1CMRv_4",
+   "Dfro1H1CMRv_5"
+  ],
+  "date": "2026-11-13",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "fleece-a258",
+  "source": "DfRYMCPEctS",
+  "name": "Костюм на флісі А-258, вельвет",
+  "category": "sport",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "М’який і приємний до тіла, теплий та комфортний костюм зі стильним сучасним кроєм — на кожен день. Кілька кольорів на вибір.",
+  "details": [
+   "Стиль, комфорт і тепло в одному комплекті",
+   "Представляємо три моделі:",
+   "А-258 — вельвет на флісі",
+   "А-270 — вафелька",
+   "А295 — вельвет із флісовою підкладкою",
+   "М’які та приємні до тіла",
+   "Теплі й комфортні",
+   "Стильний сучасний крій",
+   "Кілька кольорів на вибір"
+  ],
+  "photos": [
+   "DfRYMCPEctS_0"
+  ],
+  "date": "2026-11-03",
+  "isNew": true,
+  "hit": false
+ },
+ {
+  "slug": "fleece-a295",
+  "source": "DfRYMCPEctS",
+  "name": "Костюм А295, вельвет із флісовою підкладкою",
+  "category": "sport",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "М’який і приємний до тіла, теплий та комфортний костюм зі стильним сучасним кроєм — на кожен день. Кілька кольорів на вибір.",
+  "details": [
+   "Стиль, комфорт і тепло в одному комплекті",
+   "Представляємо три моделі:",
+   "А-258 — вельвет на флісі",
+   "А-270 — вафелька",
+   "А295 — вельвет із флісовою підкладкою",
+   "М’які та приємні до тіла",
+   "Теплі й комфортні",
+   "Стильний сучасний крій",
+   "Кілька кольорів на вибір"
+  ],
+  "photos": [
+   "DfRYMCPEctS_1"
+  ],
+  "date": "2026-11-03",
+  "isNew": true,
+  "hit": false
+ },
+ {
+  "slug": "fleece-a270",
+  "source": "DfRYMCPEctS",
+  "name": "Костюм на флісі А-270, вафелька",
+  "category": "sport",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "М’який і приємний до тіла, теплий та комфортний костюм зі стильним сучасним кроєм — на кожен день. Кілька кольорів на вибір.",
+  "details": [
+   "Стиль, комфорт і тепло в одному комплекті",
+   "Представляємо три моделі:",
+   "А-258 — вельвет на флісі",
+   "А-270 — вафелька",
+   "А295 — вельвет із флісовою підкладкою",
+   "М’які та приємні до тіла",
+   "Теплі й комфортні",
+   "Стильний сучасний крій",
+   "Кілька кольорів на вибір"
+  ],
+  "photos": [
+   "DfRYMCPEctS_2"
+  ],
+  "date": "2026-11-03",
+  "isNew": true,
+  "hit": false
+ },
+ {
+  "slug": "women-suits-violet-mint",
+  "source": "DefMSWkAp7a",
+  "name": "Жіночі костюми — фіолет, бузок, мʼята",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": true,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Насичений фіолетовий. Легкий бузковий. Стильні кольори, зручна посадка й комфорт для зимових пригод Чорні штани гармонійно доповнюють кожен образ.",
+  "details": [
+   "Ніжна м’ята",
+   "Насичений фіолетовий",
+   "Легкий бузковий",
+   "Стильні кольори, зручна посадка й комфорт для зимових пригод Чорні штани гармонійно доповнюють кожен образ",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DefMSWkAp7a_0",
+   "DefMSWkAp7a_1",
+   "DefMSWkAp7a_2",
+   "DefMSWkAp7a_3",
+   "DefMSWkAp7a_4",
+   "DefMSWkAp7a_5",
+   "DefMSWkAp7a_6",
+   "DefMSWkAp7a_7",
+   "DefMSWkAp7a_8",
+   "DefMSWkAp7a_9",
+   "DefMSWkAp7a_10",
+   "DefMSWkAp7a_11",
+   "DefMSWkAp7a_12",
+   "DefMSWkAp7a_13"
+  ],
+  "date": "2026-10-14",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "women-suits-bright",
+  "source": "DedwAw1gpzV",
+  "name": "Жіночі костюми яскравих кольорів",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": true,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Жіночі лижні костюми — яскравий настрій цієї зими. Стильні моделі в красивих кольорах: фіолетовому, бірюзовому та рожевому Комбінуйте образ для зимових прогулянок і відпочинку в горах. Куртку та штани можна придбати окремо.",
+  "details": [
+   "Стильні моделі в красивих кольорах: фіолетовому, бірюзовому та рожевому Комбінуйте образ для зимових прогулянок і відпочинку в горах",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DedwAw1gpzV_1",
+   "DedwAw1gpzV_0",
+   "DedwAw1gpzV_2",
+   "DedwAw1gpzV_3",
+   "DedwAw1gpzV_4",
+   "DedwAw1gpzV_5",
+   "DedwAw1gpzV_6",
+   "DedwAw1gpzV_7",
+   "DedwAw1gpzV_8",
+   "DedwAw1gpzV_9",
+   "DedwAw1gpzV_10",
+   "DedwAw1gpzV_11",
+   "DedwAw1gpzV_12",
+   "DedwAw1gpzV_13"
+  ],
+  "date": "2026-10-14",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "men-suit-black-milk",
+  "source": "Dedu27pgu8V",
+  "name": "Чоловічий костюм чорний з молочним",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": true,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Чоловічий лижний костюм. Стильне поєднання молочного та чорного — ефектний образ для зимових пригод. Куртку та штани можна придбати окремо.",
+  "details": [
+   "Стильне поєднання молочного та чорного — ефектний образ для зимових пригод",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "Dedu27pgu8V_0",
+   "Dedu27pgu8V_1",
+   "Dedu27pgu8V_2",
+   "Dedu27pgu8V_3",
+   "Dedu27pgu8V_4",
+   "Dedu27pgu8V_5"
+  ],
+  "date": "2026-10-14",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "suit-grey-lilac",
+  "source": "DeRnTmJgsmv",
+  "name": "Гірськолижний костюм сірий з бузковим",
+  "category": "lux",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "w",
+  "condition": "used",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "S"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [
+    [
+     "Рукав",
+     "61 см"
+    ],
+    [
+     "Півобхват грудей",
+     "55 см"
+    ],
+    [
+     "Довжина",
+     "64 см"
+    ]
+   ],
+   "pants": []
+  },
+  "lead": "Костюм у хорошому стані. Призначений для захисту від холоду, вітру, снігу та вологи під час катання в горах. Підтримує оптимальний мікроклімат тіла.",
+  "details": [],
+  "photos": [
+   "DeRnTmJgsmv_0",
+   "DeRnTmJgsmv_1",
+   "DeRnTmJgsmv_2",
+   "DeRnTmJgsmv_3",
+   "DeRnTmJgsmv_4"
+  ],
+  "date": "2026-10-09",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "plus-men-navy",
+  "source": "DeFNS6kAmUL",
+  "name": "Чоловічий костюм батал темно-синій",
+  "category": "plus",
+  "also": [
+   "suits-m"
+  ],
+  "gender": "m",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL",
+   "4XL",
+   "5XL",
+   "6XL",
+   "7XL",
+   "8XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Чоловічий лижний костюм батал. Стильний темно-синій комплект для зимових пригод Куртка з теплою підкладкою, зручні штани на підтяжках — комфорт і свобода рухів. Куртку та штани можна придбати окремо.",
+  "details": [
+   "Стильний темно-синій комплект для зимових пригод Куртка з теплою підкладкою, зручні штани на підтяжках — комфорт і свобода рухів",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DeFNS6kAmUL_0",
+   "DeFNS6kAmUL_1",
+   "DeFNS6kAmUL_2",
+   "DeFNS6kAmUL_3",
+   "DeFNS6kAmUL_4",
+   "DeFNS6kAmUL_5"
+  ],
+  "date": "2026-10-04",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "women-suits-navy-graphite",
+  "source": "DeFHGX6AmX8",
+  "name": "Жіночі костюми — глибокий синій і графіт",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стильні жіночі лижні костюми — у глибокому синьому та графітовому кольорах.",
+  "details": [],
+  "photos": [
+   "DeFHGX6AmX8_1",
+   "DeFHGX6AmX8_0",
+   "DeFHGX6AmX8_2",
+   "DeFHGX6AmX8_3",
+   "DeFHGX6AmX8_4",
+   "DeFHGX6AmX8_5",
+   "DeFHGX6AmX8_6",
+   "DeFHGX6AmX8_7",
+   "DeFHGX6AmX8_8",
+   "DeFHGX6AmX8_9",
+   "DeFHGX6AmX8_10",
+   "DeFHGX6AmX8_11"
+  ],
+  "date": "2026-10-04",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "women-suits-white-yoke",
+  "source": "DeEkBS-gpWd",
+  "name": "Жіночі костюми з білою кокеткою",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Малинові Блакитні Лавандові. Куртку та штани можна придбати окремо. Великий вибір моделей і розмірів.",
+  "details": [
+   "Малинові Блакитні Лавандові",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DeEkBS-gpWd_1",
+   "DeEkBS-gpWd_0",
+   "DeEkBS-gpWd_2",
+   "DeEkBS-gpWd_3",
+   "DeEkBS-gpWd_4",
+   "DeEkBS-gpWd_5",
+   "DeEkBS-gpWd_6",
+   "DeEkBS-gpWd_7",
+   "DeEkBS-gpWd_8",
+   "DeEkBS-gpWd_9",
+   "DeEkBS-gpWd_10",
+   "DeEkBS-gpWd_11",
+   "DeEkBS-gpWd_12",
+   "DeEkBS-gpWd_13",
+   "DeEkBS-gpWd_14"
+  ],
+  "date": "2026-10-04",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "plus-women-grey",
+  "source": "DeEMpDagn3c",
+  "name": "Жіночий костюм батал сірий",
+  "category": "plus",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "2XL",
+   "3XL",
+   "4XL",
+   "5XL",
+   "6XL",
+   "7XL",
+   "8XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Жіночий лижний костюм батал. Мембрана 20 000. Куртку та штани можна придбати окремо.",
+  "details": [
+   "Мембрана 20 000",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DeEMpDagn3c_0",
+   "DeEMpDagn3c_1",
+   "DeEMpDagn3c_2",
+   "DeEMpDagn3c_3",
+   "DeEMpDagn3c_4"
+  ],
+  "date": "2026-10-04",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "suit-milk-black",
+  "source": "DeC2lcXAsCU",
+  "name": "Лижний костюм молочного кольору",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": true,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стильний лижний костюм молочного кольору — виглядає просто розкішно. Куртку та штани можна придбати окремо.",
+  "details": [
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DeC2lcXAsCU_0",
+   "DeC2lcXAsCU_1",
+   "DeC2lcXAsCU_2",
+   "DeC2lcXAsCU_3",
+   "DeC2lcXAsCU_4",
+   "DeC2lcXAsCU_5"
+  ],
+  "date": "2026-10-03",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "suit-black-azure",
+  "source": "Dd8bFBZgr3_",
+  "name": "Лижний комплект чорний з блакитним",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": true,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Новинка сезону — лижний комплект, у якому хочеться підкорювати схили. Стильний, комфортний і готовий до зимових пригод. Мембрана 20 000.",
+  "details": [
+   "Стильний, комфортний і готовий до зимових пригод",
+   "Мембрана 20 000",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "Dd8bFBZgr3__0",
+   "Dd8bFBZgr3__1",
+   "Dd8bFBZgr3__2",
+   "Dd8bFBZgr3__3",
+   "Dd8bFBZgr3__4",
+   "Dd8bFBZgr3__5"
+  ],
+  "date": "2026-10-01",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "women-suit-azure-fuchsia",
+  "source": "Dd8XT6-gtko",
+  "name": "Жіночий костюм блакитний, фуксія, фіолет",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": true,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Новинка сезону — стильний жіночий лижний костюм. Яскраве поєднання кольорів — для тих, хто хоче бути помітною на схилі. Мембрана — 20 000.",
+  "details": [
+   "Яскраве поєднання кольорів — для тих, хто хоче бути помітною на схилі",
+   "Мембрана — 20 000"
+  ],
+  "photos": [
+   "Dd8XT6-gtko_0",
+   "Dd8XT6-gtko_1",
+   "Dd8XT6-gtko_2",
+   "Dd8XT6-gtko_3",
+   "Dd8XT6-gtko_4"
+  ],
+  "date": "2026-10-01",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "jacket-fur-hood",
+  "source": "Dd7ATYEgsq1",
+  "name": "Жіноча лижна куртка з хутряним капюшоном",
+  "category": "outer",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": 6000,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [
+    [
+     "Рукав",
+     "66 см"
+    ],
+    [
+     "Півобхват грудей",
+     "68 см"
+    ],
+    [
+     "Довжина",
+     "72 см"
+    ]
+   ],
+   "pants": [
+    [
+     "Стегна, півобхват",
+     "72 см"
+    ]
+   ]
+  },
+  "lead": "Стильна жіноча лижна куртка з розкішним хутряним капюшоном! Стегна — 72 см. Штани можна придбати додатково.",
+  "details": [
+   "Стегна — 72 см",
+   "Штани можна придбати додатково"
+  ],
+  "photos": [
+   "Dd7ATYEgsq1_0",
+   "Dd7ATYEgsq1_1",
+   "Dd7ATYEgsq1_2",
+   "Dd7ATYEgsq1_3",
+   "Dd7ATYEgsq1_4"
+  ],
+  "date": "2026-09-30",
+  "isNew": false,
+  "hit": true
+ },
+ {
+  "slug": "women-suit-raspberry",
+  "source": "Dd6rXJOgk9h",
+  "name": "Жіночий костюм малиновий з чорним",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Жіночий лижний костюм — куртка та штани, які створюють готовий стильний образ. Для схилу, зимових поїздок і яскравих фото. Можна придбати комплектом або окремо.",
+  "details": [
+   "Для схилу, зимових поїздок і яскравих фото",
+   "Можна придбати комплектом або окремо"
+  ],
+  "photos": [
+   "Dd6rXJOgk9h_0",
+   "Dd6rXJOgk9h_1",
+   "Dd6rXJOgk9h_2",
+   "Dd6rXJOgk9h_3",
+   "Dd6rXJOgk9h_4"
+  ],
+  "date": "2026-09-30",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "akasaka-lime-grey",
+  "source": "Ddzizc9ghfP",
+  "name": "SNOW AKASAKA лайм і сірий",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "SNOW AKASAKA",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Яскрава куртка + чорні штани — образ, який неможливо не помітити. Мембрана 20 000. Для лиж, сноуборду та зимового відпочинку.",
+  "details": [
+   "Яскрава куртка + чорні штани — образ, який неможливо не помітити",
+   "Мембрана 20 000",
+   "Для лиж, сноуборду та зимового відпочинку",
+   "Куртку і штани можна придбати окремо"
+  ],
+  "photos": [
+   "Ddzizc9ghfP_0",
+   "Ddzizc9ghfP_1",
+   "Ddzizc9ghfP_2",
+   "Ddzizc9ghfP_3",
+   "Ddzizc9ghfP_4"
+  ],
+  "date": "2026-09-28",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "plus-snow-grey",
+  "source": "Ddw24k9gvLS",
+  "name": "Батал SNOW сірий",
+  "category": "plus",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "w",
+  "condition": "new",
+  "brand": "SNOW",
+  "price": null,
+  "sizes": [
+   "2XL",
+   "3XL",
+   "4XL",
+   "5XL",
+   "6XL",
+   "7XL",
+   "8XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Жіночий лижний костюм - Батал- Snow. Мембрана 20 000 мм. Захист від вітру та вологи.",
+  "details": [
+   "Мембрана 20 000 мм",
+   "Захист від вітру та вологи",
+   "Теплий та комфортний",
+   "Ідеальний для лиж, сноуборду та зимового відпочинку",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "Ddw24k9gvLS_1",
+   "Ddw24k9gvLS_0",
+   "Ddw24k9gvLS_2",
+   "Ddw24k9gvLS_3",
+   "Ddw24k9gvLS_4",
+   "Ddw24k9gvLS_5"
+  ],
+  "date": "2026-09-26",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "plus-snow-violet",
+  "source": "DdwxqKugotq",
+  "name": "Батал SNOW фіолетовий",
+  "category": "plus",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "w",
+  "condition": "new",
+  "brand": "SNOW",
+  "price": null,
+  "sizes": [
+   "2XL",
+   "3XL",
+   "4XL",
+   "5XL",
+   "6XL",
+   "7XL",
+   "8XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Жіночий лижний костюм - Батал- Snow. Мембрана 20 000 мм. Захист від вітру та вологи.",
+  "details": [
+   "Мембрана 20 000 мм",
+   "Захист від вітру та вологи",
+   "Теплий та комфортний",
+   "Ідеальний для лиж, сноуборду та зимового відпочинку",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdwxqKugotq_0",
+   "DdwxqKugotq_1",
+   "DdwxqKugotq_2",
+   "DdwxqKugotq_3",
+   "DdwxqKugotq_4"
+  ],
+  "date": "2026-09-26",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "plus-snow-turquoise-grey",
+  "source": "Ddvz_RxAjYy",
+  "name": "Батал SNOW бірюзовий із сірим рукавом",
+  "category": "plus",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "w",
+  "condition": "new",
+  "brand": "SNOW",
+  "price": null,
+  "sizes": [
+   "2XL",
+   "3XL",
+   "4XL",
+   "5XL",
+   "6XL",
+   "7XL",
+   "8XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Жіночий лижний костюм - Батал- Snow. Мембрана 20 000 мм. Захист від вітру та вологи.",
+  "details": [
+   "Мембрана 20 000 мм",
+   "Захист від вітру та вологи",
+   "Теплий та комфортний",
+   "Ідеальний для лиж, сноуборду та зимового відпочинку",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "Ddvz_RxAjYy_0",
+   "Ddvz_RxAjYy_1",
+   "Ddvz_RxAjYy_2",
+   "Ddvz_RxAjYy_3",
+   "Ddvz_RxAjYy_4",
+   "Ddvz_RxAjYy_5"
+  ],
+  "date": "2026-09-26",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "plus-snow-turquoise",
+  "source": "DdvhqUDgioH",
+  "name": "Батал SNOW бірюзовий",
+  "category": "plus",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "w",
+  "condition": "new",
+  "brand": "SNOW",
+  "price": null,
+  "sizes": [
+   "2XL",
+   "3XL",
+   "4XL",
+   "5XL",
+   "6XL",
+   "7XL",
+   "8XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Жіночий лижний костюм - Батал- Snow. Мембрана 20 000 мм. Захист від вітру та вологи.",
+  "details": [
+   "Мембрана 20 000 мм",
+   "Захист від вітру та вологи",
+   "Теплий та комфортний",
+   "Ідеальний для лиж, сноуборду та зимового відпочинку",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdvhqUDgioH_0",
+   "DdvhqUDgioH_1",
+   "DdvhqUDgioH_2",
+   "DdvhqUDgioH_3",
+   "DdvhqUDgioH_4"
+  ],
+  "date": "2026-09-26",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "super-snow-navy-mint",
+  "source": "DdveLVQAhPz",
+  "name": "Super Snow темно-синій з мʼятним",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": "Super Snow",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Жіночий лижний костюм Super Snow. Мембрана 20 000 мм. Захист від вітру та вологи.",
+  "details": [
+   "Мембрана 20 000 мм",
+   "Захист від вітру та вологи",
+   "Теплий та комфортний",
+   "Ідеальний для лиж, сноуборду та зимового відпочинку",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdveLVQAhPz_0",
+   "DdveLVQAhPz_1",
+   "DdveLVQAhPz_2",
+   "DdveLVQAhPz_3",
+   "DdveLVQAhPz_4",
+   "DdveLVQAhPz_5"
+  ],
+  "date": "2026-09-26",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "women-suits-lime-lilac",
+  "source": "DdujHHmgqpB",
+  "name": "Яскраві костюми — салатовий і бузковий",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": true,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стильні образи для катання на лижах, сноуборді та відпочинку в горах. Салатовий чи бузковий — який обираєш ти. Доступні ціни.",
+  "details": [
+   "Стильні образи для катання на лижах, сноуборді та відпочинку в горах",
+   "Салатовий чи бузковий — який обираєш ти?",
+   "Доступні ціни"
+  ],
+  "photos": [
+   "DdujHHmgqpB_1",
+   "DdujHHmgqpB_0",
+   "DdujHHmgqpB_2",
+   "DdujHHmgqpB_3",
+   "DdujHHmgqpB_4",
+   "DdujHHmgqpB_5",
+   "DdujHHmgqpB_6",
+   "DdujHHmgqpB_7",
+   "DdujHHmgqpB_8",
+   "DdujHHmgqpB_9",
+   "DdujHHmgqpB_10",
+   "DdujHHmgqpB_11",
+   "DdujHHmgqpB_12"
+  ],
+  "date": "2026-09-26",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "women-suit-mint",
+  "source": "DduSa2YAqYS",
+  "name": "Мʼятний лижний костюм",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": "SNOW AKASAKA",
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Зима кличе в гори — час збиратися на лижі. SNOW AKASAKA — костюм для тих, хто любить активний відпочинок і хоче почуватися зручно на схилі. Мембрана 20 000.",
+  "details": [
+   "SNOW AKASAKA — костюм для тих, хто любить активний відпочинок і хоче почуватися зручно на схилі",
+   "Мембрана 20 000",
+   "Куртку та штани можна придбати окремо",
+   "Для лиж, сноуборду й зимових пригод"
+  ],
+  "photos": [
+   "DduSa2YAqYS_0",
+   "DduSa2YAqYS_1",
+   "DduSa2YAqYS_2",
+   "DduSa2YAqYS_3",
+   "DduSa2YAqYS_4",
+   "DduSa2YAqYS_5"
+  ],
+  "date": "2026-09-25",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "plus-snow-indigo",
+  "source": "DduLHVdglrZ",
+  "name": "Батал SNOW індиго",
+  "category": "plus",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "w",
+  "condition": "new",
+  "brand": "SNOW",
+  "price": null,
+  "sizes": [
+   "2XL",
+   "3XL",
+   "4XL",
+   "5XL",
+   "6XL",
+   "7XL",
+   "8XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "SNOW — жіночі лижні костюми батал. Мембрана 20 000. Яскравий образ для лиж, сноуборду й зимових пригод.",
+  "details": [
+   "Мембрана 20 000",
+   "Яскравий образ для лиж, сноуборду й зимових пригод",
+   "Комфорт і свобода рухів — щоб насолоджуватися кожною поїздкою",
+   "Куртку та штани можна придбати разом або окремо"
+  ],
+  "photos": [
+   "DduLHVdglrZ_0",
+   "DduLHVdglrZ_1",
+   "DduLHVdglrZ_2",
+   "DduLHVdglrZ_3",
+   "DduLHVdglrZ_4"
+  ],
+  "date": "2026-09-25",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "men-suits-collection",
+  "source": "DdtCgKBgn3-",
+  "name": "Чоловічі костюми — великий вибір",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": true,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Для лиж для сноуборду для зимових пригод. Стильні, сучасні та комфортні. Мембрана 20 000.",
+  "details": [
+   "Для лиж для сноуборду для зимових пригод",
+   "Стильні, сучасні та комфортні",
+   "Мембрана 20 000",
+   "Класні кольори й моделі на будь-який смак"
+  ],
+  "photos": [
+   "DdtCgKBgn3-_2",
+   "DdtCgKBgn3-_0",
+   "DdtCgKBgn3-_1",
+   "DdtCgKBgn3-_3",
+   "DdtCgKBgn3-_4",
+   "DdtCgKBgn3-_5",
+   "DdtCgKBgn3-_6",
+   "DdtCgKBgn3-_7",
+   "DdtCgKBgn3-_8",
+   "DdtCgKBgn3-_9",
+   "DdtCgKBgn3-_10"
+  ],
+  "date": "2026-09-25",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "men-suit-black",
+  "source": "DdrxCQFiAOt",
+  "name": "Чоловічий костюм чорний",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Чоловічий лижний комплект для катання на лижах, сноуборді та активного відпочинку. Куртка з ефектною підкладкою та зручними кишенями. Штани з підтяжками для комфортної посадки.",
+  "details": [
+   "Чоловічий лижний комплект для катання на лижах, сноуборді та активного відпочинку",
+   "Куртка з ефектною підкладкою та зручними кишенями",
+   "Штани з підтяжками для комфортної посадки",
+   "Мембрана 20 000",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdrxCQFiAOt_1",
+   "DdrxCQFiAOt_0",
+   "DdrxCQFiAOt_2",
+   "DdrxCQFiAOt_3",
+   "DdrxCQFiAOt_4",
+   "DdrxCQFiAOt_5",
+   "DdrxCQFiAOt_6"
+  ],
+  "date": "2026-09-24",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "audsa-graphite",
+  "source": "DdrskKTgif8",
+  "name": "Комплект AUDSA графітовий",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "AUDSA",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стильний чоловічий лижний комплект AUDSA — для катання на лижах, сноуборді та активного зимового відпочинку. Темний дизайн. Зручна куртка з функціональними кишенями.",
+  "details": [
+   "Темний дизайн",
+   "Зручна куртка з функціональними кишенями",
+   "Штани з підтяжками — комфортна посадка під час руху",
+   "Мембрана 20 000",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdrskKTgif8_1",
+   "DdrskKTgif8_0",
+   "DdrskKTgif8_2",
+   "DdrskKTgif8_3",
+   "DdrskKTgif8_4"
+  ],
+  "date": "2026-09-24",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "akasaka-grey-orange",
+  "source": "DdrlDYpgj-6",
+  "name": "SNOW AKASAKA сірий з помаранчевим",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "SNOW AKASAKA",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "SNOW AKASAKA — чоловічий лижний комплект. Куртка та штани на підтяжках — для лиж, сноуборду й активного зимового відпочинку. Мембрана 20 000.",
+  "details": [
+   "Куртка та штани на підтяжках — для лиж, сноуборду й активного зимового відпочинку",
+   "Мембрана 20 000",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdrlDYpgj-6_0",
+   "DdrlDYpgj-6_1",
+   "DdrlDYpgj-6_2",
+   "DdrlDYpgj-6_3",
+   "DdrlDYpgj-6_4"
+  ],
+  "date": "2026-09-24",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "men-suit-black-board",
+  "source": "DdrUICQgptL",
+  "name": "Чоловічий костюм для лиж і сноуборду",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стильний чоловічий лижний костюм — для лиж, сноуборду та активного відпочинку. Практичний темний колір. Куртка та штани — можна придбати окремо.",
+  "details": [
+   "Практичний темний колір",
+   "Куртка та штани — можна придбати окремо"
+  ],
+  "photos": [
+   "DdrUICQgptL_1",
+   "DdrUICQgptL_0",
+   "DdrUICQgptL_2",
+   "DdrUICQgptL_3",
+   "DdrUICQgptL_4",
+   "DdrUICQgptL_5"
+  ],
+  "date": "2026-09-24",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "akasaka-beige",
+  "source": "DdrQMX8AptO",
+  "name": "SNOW AKASAKA бежевий",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "SNOW AKASAKA",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Лижний костюм SNOW AKASAKA. Стильний, зручний і якісний вибір для лиж, сноуборду та зимового відпочинку. Мембрана 20 000.",
+  "details": [
+   "Стильний, зручний і якісний вибір для лиж, сноуборду та зимового відпочинку",
+   "Мембрана 20 000",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdrQMX8AptO_1",
+   "DdrQMX8AptO_0",
+   "DdrQMX8AptO_2",
+   "DdrQMX8AptO_3",
+   "DdrQMX8AptO_4",
+   "DdrQMX8AptO_5"
+  ],
+  "date": "2026-09-24",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "audsa-blue",
+  "source": "DdrK_ueApN0",
+  "name": "AUDSA яскраво-синій",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "AUDSA",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Яскравий лижний костюм AUDSA. Для лиж, сноуборду та активного зимового відпочинку. Мембрана 20 000.",
+  "details": [
+   "Для лиж, сноуборду та активного зимового відпочинку",
+   "Мембрана 20 000",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdrK_ueApN0_2",
+   "DdrK_ueApN0_0",
+   "DdrK_ueApN0_1",
+   "DdrK_ueApN0_3",
+   "DdrK_ueApN0_4",
+   "DdrK_ueApN0_5"
+  ],
+  "date": "2026-09-24",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "akasaka-graphite-lime",
+  "source": "DdrJmMCAjGe",
+  "name": "SNOW AKASAKA графіт з лаймом",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "SNOW AKASAKA",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Яскравий лижний костюм SNOW AKASAKA. Для лиж, сноуборду та активного зимового відпочинку. Мембрана 20 000.",
+  "details": [
+   "Для лиж, сноуборду та активного зимового відпочинку",
+   "Мембрана 20 000",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdrJmMCAjGe_0",
+   "DdrJmMCAjGe_1",
+   "DdrJmMCAjGe_2",
+   "DdrJmMCAjGe_3",
+   "DdrJmMCAjGe_4"
+  ],
+  "date": "2026-09-24",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "snow-anorak-khaki",
+  "source": "Ddq7c5VgrDb",
+  "name": "Анорак SNOW хакі",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "SNOW",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Яскравий лижний анорак SNOW. Для лиж, сноуборду та активного зимового відпочинку. Мембрана 20 000.",
+  "details": [
+   "Для лиж, сноуборду та активного зимового відпочинку",
+   "Мембрана 20 000",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "Ddq7c5VgrDb_0",
+   "Ddq7c5VgrDb_1",
+   "Ddq7c5VgrDb_2",
+   "Ddq7c5VgrDb_3",
+   "Ddq7c5VgrDb_4"
+  ],
+  "date": "2026-09-24",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "akasaka-graphite-red",
+  "source": "Ddq0fb-AiGY",
+  "name": "SNOW AKASAKA графіт з червоним",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "SNOW AKASAKA",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "SNOW AKASAKA — костюм, який помітно на схилі. Графітова куртка з яскравими помаранчевими акцентами + чорні лижні штани на підтяжках Зручний варіант для лиж, сноуборду та зимового відпочинку. Куртку й штани можна придбати окремо.",
+  "details": [
+   "Графітова куртка з яскравими помаранчевими акцентами + чорні лижні штани на підтяжках Зручний варіант для лиж, сноуборду та зимового відпочинку",
+   "Куртку й штани можна придбати окремо"
+  ],
+  "photos": [
+   "Ddq0fb-AiGY_0",
+   "Ddq0fb-AiGY_1",
+   "Ddq0fb-AiGY_2",
+   "Ddq0fb-AiGY_3",
+   "Ddq0fb-AiGY_4"
+  ],
+  "date": "2026-09-24",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "audsa-navy",
+  "source": "DdqumbYAuTS",
+  "name": "AUDSA темно-синій",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "AUDSA",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Чоловічий лижний костюм AUDSA — стильний темно-синій верх і чорні штани. Для лиж, сноуборду та зимового відпочинку. Мембрана 20 000.",
+  "details": [
+   "Для лиж, сноуборду та зимового відпочинку",
+   "Мембрана 20 000",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdqumbYAuTS_0",
+   "DdqumbYAuTS_1",
+   "DdqumbYAuTS_2",
+   "DdqumbYAuTS_3",
+   "DdqumbYAuTS_4"
+  ],
+  "date": "2026-09-24",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "audsa-black",
+  "source": "DdqkH0lgo-A",
+  "name": "AUDSA чорний",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "AUDSA",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Графітові акценти, впевнений стиль і повна свобода руху — для лиж, сноуборду та зимових пригод. Куртку та штани можна придбати окремо.",
+  "details": [
+   "Графітові акценти, впевнений стиль і повна свобода руху — для лиж, сноуборду та зимових пригод",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdqkH0lgo-A_1",
+   "DdqkH0lgo-A_0",
+   "DdqkH0lgo-A_2",
+   "DdqkH0lgo-A_3",
+   "DdqkH0lgo-A_4"
+  ],
+  "date": "2026-09-24",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "men-suit-lime-graphite",
+  "source": "Ddqdnz0gt0R",
+  "name": "Костюм лайм і графіт",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Яскравий лижний костюм для тих, хто любить виділятися. Неоново-зелена куртка, графітові вставки та чорні штани — ефектний образ для лиж, сноуборду й зимового відпочинку. Мембрана 20 000.",
+  "details": [
+   "Неоново-зелена куртка, графітові вставки та чорні штани — ефектний образ для лиж, сноуборду й зимового відпочинку",
+   "Мембрана 20 000",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "Ddqdnz0gt0R_3",
+   "Ddqdnz0gt0R_0",
+   "Ddqdnz0gt0R_1",
+   "Ddqdnz0gt0R_2",
+   "Ddqdnz0gt0R_4",
+   "Ddqdnz0gt0R_5"
+  ],
+  "date": "2026-09-24",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "akasaka-lime-white",
+  "source": "Ddqb-CFAqdn",
+  "name": "SNOW AKASAKA лайм і білий",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "SNOW AKASAKA",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Яскрава куртка + чорні штани — образ, який неможливо не помітити. Мембрана 20 000. Для лиж, сноуборду та зимового відпочинку.",
+  "details": [
+   "Яскрава куртка + чорні штани — образ, який неможливо не помітити",
+   "Мембрана 20 000",
+   "Для лиж, сноуборду та зимового відпочинку",
+   "Куртку і штани можна придбати окремо"
+  ],
+  "photos": [
+   "Ddqb-CFAqdn_1",
+   "Ddqb-CFAqdn_0",
+   "Ddqb-CFAqdn_2",
+   "Ddqb-CFAqdn_3",
+   "Ddqb-CFAqdn_4",
+   "Ddqb-CFAqdn_5"
+  ],
+  "date": "2026-09-24",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "women-suit-pink-print",
+  "source": "DdpQc3fgn02",
+  "name": "Жіночий костюм рожевий з принтом",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Яскравий жіночий лижний костюм — для тих, хто хоче виглядати стильно навіть на схилі. Теплий, зручний та комфортний. Мембрана 20 000.",
+  "details": [
+   "Теплий, зручний та комфортний",
+   "Мембрана 20 000",
+   "Для лиж, сноуборду та зимового відпочинку",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdpQc3fgn02_0",
+   "DdpQc3fgn02_1",
+   "DdpQc3fgn02_2",
+   "DdpQc3fgn02_3"
+  ],
+  "date": "2026-09-24",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "women-suit-geo-print",
+  "source": "DdpNo4rAqJm",
+  "name": "Жіночий костюм з геометричним принтом",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Яскравий жіночий гірськолижний костюм. Ефектний яскравий. Для лиж, сноуборду та зимового відпочинку.",
+  "details": [
+   "Ефектний яскравий",
+   "Для лиж, сноуборду та зимового відпочинку",
+   "Куртка + чорні лижні штани",
+   "Зручна посадка та стильний спортивний образ",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdpNo4rAqJm_0",
+   "DdpNo4rAqJm_1",
+   "DdpNo4rAqJm_2",
+   "DdpNo4rAqJm_3"
+  ],
+  "date": "2026-09-23",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "women-suit-neon-print",
+  "source": "DdpJ2jxAizV",
+  "name": "Жіночий костюм з неоновим принтом",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Яскравий жіночий гірськолижний костюм. Ефектний яскравий принт. Для лиж, сноуборду та зимового відпочинку.",
+  "details": [
+   "Ефектний яскравий принт",
+   "Для лиж, сноуборду та зимового відпочинку",
+   "Куртка + чорні лижні штани",
+   "Зручна посадка та стильний спортивний образ",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdpJ2jxAizV_1",
+   "DdpJ2jxAizV_0",
+   "DdpJ2jxAizV_2",
+   "DdpJ2jxAizV_3"
+  ],
+  "date": "2026-09-23",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "women-suit-coral-print",
+  "source": "DdpGVWZAvEO",
+  "name": "Жіночий костюм з коралово-салатовим принтом",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Яскравий жіночий гірськолижний костюм. Куртка + лижні штани. Ідеально для лиж, сноуборду та зимового відпочинку.",
+  "details": [
+   "Куртка + лижні штани",
+   "Ідеально для лиж, сноуборду та зимового відпочинку",
+   "Теплий, зручний та практичний",
+   "Куртка зі снігозахисною спідницею",
+   "Яскравий принт і гарна посадка по фігурі",
+   "Чорні штани легко поєднуються з образом"
+  ],
+  "photos": [
+   "DdpGVWZAvEO_1",
+   "DdpGVWZAvEO_0",
+   "DdpGVWZAvEO_2",
+   "DdpGVWZAvEO_3",
+   "DdpGVWZAvEO_4"
+  ],
+  "date": "2026-09-23",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "aolugang-pink-turquoise",
+  "source": "DdpDvs0ggkN",
+  "name": "AOLUGANG рожевий з бірюзою",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": "AOLUGANG",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Жіночий гірськолижний костюм AOLUGANG. Яскравий, стильний та комфортний варіант для лиж, сноуборду та зимового відпочинку. Мембрана 20 000.",
+  "details": [
+   "Яскравий, стильний та комфортний варіант для лиж, сноуборду та зимового відпочинку",
+   "Мембрана 20 000",
+   "Захист від снігу та вітру",
+   "Теплий і комфортний",
+   "Снігозахисна спідниця всередині куртки",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdpDvs0ggkN_0",
+   "DdpDvs0ggkN_1",
+   "DdpDvs0ggkN_2",
+   "DdpDvs0ggkN_3",
+   "DdpDvs0ggkN_4"
+  ],
+  "date": "2026-09-23",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "men-suit-graphite-winter",
+  "source": "DdoZ_wGgge7",
+  "name": "Чоловічий зимовий костюм графітовий",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Чоловічий зимовий лижний костюм. Стильний та теплий костюм для зими й активного відпочинку. Захист від вітру, снігу та вологи.",
+  "details": [
+   "Стильний та теплий костюм для зими й активного відпочинку",
+   "Захист від вітру, снігу та вологи",
+   "Анорак + штани",
+   "Якісний матеріал та продуманий крій",
+   "Ідеально для лиж, сноуборду та зимових прогулянок",
+   "Костюм можна придбати комплектом або окремо — куртку/штани"
+  ],
+  "photos": [
+   "DdoZ_wGgge7_1",
+   "DdoZ_wGgge7_0",
+   "DdoZ_wGgge7_2",
+   "DdoZ_wGgge7_3",
+   "DdoZ_wGgge7_4",
+   "DdoZ_wGgge7_5"
+  ],
+  "date": "2026-09-23",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "suit-beige-black-board",
+  "source": "DdoXP2hAtrP",
+  "name": "Костюм бежевий з чорним",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стильний, теплий та комфортний. Мембрана 20 000 — високий захист від снігу, вітру та вологи. Чудовий вибір для лиж, сноуборду та активного зимового відпочинку.",
+  "details": [
+   "Стильний, теплий та комфортний",
+   "Мембрана 20 000 — високий захист від снігу, вітру та вологи",
+   "Чудовий вибір для лиж, сноуборду та активного зимового відпочинку",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdoXP2hAtrP_1",
+   "DdoXP2hAtrP_0",
+   "DdoXP2hAtrP_2",
+   "DdoXP2hAtrP_3"
+  ],
+  "date": "2026-09-23",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "suit-black-orange",
+  "source": "DdoUjSrAjth",
+  "name": "Костюм чорний з помаранчевим",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стильний, теплий та комфортний. Мембрана 20 000 — високий захист від снігу, вітру та вологи. Чудовий вибір для лиж, сноуборду та активного зимового відпочинку.",
+  "details": [
+   "Стильний, теплий та комфортний",
+   "Мембрана 20 000 — високий захист від снігу, вітру та вологи",
+   "Чудовий вибір для лиж, сноуборду та активного зимового відпочинку",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdoUjSrAjth_3",
+   "DdoUjSrAjth_0",
+   "DdoUjSrAjth_1",
+   "DdoUjSrAjth_2",
+   "DdoUjSrAjth_4"
+  ],
+  "date": "2026-09-23",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "audsa-black-milk",
+  "source": "DdoOThQAs1i",
+  "name": "AUDSA чорний з молочним",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "AUDSA",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стиль, комфорт і захист для справжньої зими. Для катання на лижах. Для сноуборду.",
+  "details": [
+   "Стиль, комфорт і захист для справжньої зими",
+   "Для катання на лижах",
+   "Для сноуборду",
+   "Для активного зимового відпочинку",
+   "Захищає від вітру та снігу",
+   "Теплий та комфортний",
+   "Зручна посадка, не сковує рухів",
+   "Стильний спортивний дизайн",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdoOThQAs1i_2",
+   "DdoOThQAs1i_0",
+   "DdoOThQAs1i_1",
+   "DdoOThQAs1i_3",
+   "DdoOThQAs1i_4",
+   "DdoOThQAs1i_5"
+  ],
+  "date": "2026-09-23",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "akasaka-black-grey",
+  "source": "DdmuHfKiAWT",
+  "name": "SNOW AKASAKA чорний із сірим",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "SNOW AKASAKA",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Мембрана 20 000 мм — захист від снігу, вологи та вітру. Теплий та комфортний для активної зими. Сучасний спортивний дизайн.",
+  "details": [
+   "Мембрана 20 000 мм — захист від снігу, вологи та вітру",
+   "Теплий та комфортний для активної зими",
+   "Сучасний спортивний дизайн",
+   "Функціональні кишені та зручна посадка",
+   "Куртку та штани можна придбати окремо",
+   "Для лиж, сноуборду та зимового відпочинку"
+  ],
+  "photos": [
+   "DdmuHfKiAWT_3",
+   "DdmuHfKiAWT_0",
+   "DdmuHfKiAWT_1",
+   "DdmuHfKiAWT_2",
+   "DdmuHfKiAWT_4",
+   "DdmuHfKiAWT_5"
+  ],
+  "date": "2026-09-23",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "snow-black-red",
+  "source": "DdmpK-SiH6j",
+  "name": "SNOW чорний з червоним",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "SNOW",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Чоловічий лижний костюм SNOW. Стильний та функціональний комплект для активної зими. Мембрана 20 000 мм.",
+  "details": [
+   "Стильний та функціональний комплект для активної зими",
+   "Мембрана 20 000 мм",
+   "Теплий, вітро- та вологозахисний",
+   "Куртка з термовідбивною підкладкою",
+   "Штани на зручних шлейках",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdmpK-SiH6j_1",
+   "DdmpK-SiH6j_0",
+   "DdmpK-SiH6j_2",
+   "DdmpK-SiH6j_3",
+   "DdmpK-SiH6j_4"
+  ],
+  "date": "2026-09-22",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "audsa-black-classic",
+  "source": "DdmmzhKiKwG",
+  "name": "AUDSA чорний класичний",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "AUDSA",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Чоловічий лижний костюм AUDSA. Стильний спортивний дизайн. Мембрана 20 000 мм.",
+  "details": [
+   "Стильний спортивний дизайн",
+   "Мембрана 20 000 мм",
+   "Теплий, вітро- та вологозахисний",
+   "Штани на зручних шлейках",
+   "Багато функціональних кишень",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdmmzhKiKwG_0",
+   "DdmmzhKiKwG_1",
+   "DdmmzhKiKwG_2",
+   "DdmmzhKiKwG_3",
+   "DdmmzhKiKwG_4"
+  ],
+  "date": "2026-09-22",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "akasaka-anorak-black",
+  "source": "DdmgTf_iBAt",
+  "name": "Анорак SNOW AKASAKA чорний",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "SNOW AKASAKA",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Чоловічий лижний костюм-анорак SNOW AKASAKA. Стильний сучасний дизайн. Мембрана 20 000 мм — високий рівень захисту від вологи та снігу.",
+  "details": [
+   "Стильний сучасний дизайн",
+   "Мембрана 20 000 мм — високий рівень захисту від вологи та снігу",
+   "Захист від вітру",
+   "Теплий та комфортний",
+   "Функціональні кишені та блискавки",
+   "Куртку та штани можна придбати окремо",
+   "Для лиж, сноуборду та активного зимового відпочинку"
+  ],
+  "photos": [
+   "DdmgTf_iBAt_0",
+   "DdmgTf_iBAt_1",
+   "DdmgTf_iBAt_2",
+   "DdmgTf_iBAt_3",
+   "DdmgTf_iBAt_4",
+   "DdmgTf_iBAt_5"
+  ],
+  "date": "2026-09-22",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "plus-akasaka-grey",
+  "source": "DdmQ8NeiGCb",
+  "name": "SNOW AKASAKA батал сірий",
+  "category": "plus",
+  "also": [
+   "suits-m"
+  ],
+  "gender": "m",
+  "condition": "new",
+  "brand": "SNOW AKASAKA",
+  "price": null,
+  "sizes": [
+   "4XL",
+   "5XL",
+   "6XL",
+   "7XL",
+   "8XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Чоловічі лижні костюми SNOW AKASAKA — БАТАЛИ. Мембранна-20000мм тканина — захист від вологи та вітру. Теплі, зручні та комфортні для активного відпочинку.",
+  "details": [
+   "Мембранна-20000мм тканина — захист від вологи та вітру",
+   "Теплі, зручні та комфортні для активного відпочинку",
+   "Функціональна термопідкладка",
+   "Куртку та штани можна придбати окремо",
+   "Підійдуть для лиж, сноуборду та зимових прогулянок"
+  ],
+  "photos": [
+   "DdmQ8NeiGCb_0",
+   "DdmQ8NeiGCb_1",
+   "DdmQ8NeiGCb_2",
+   "DdmQ8NeiGCb_3",
+   "DdmQ8NeiGCb_4"
+  ],
+  "date": "2026-09-22",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "snow-beige-black",
+  "source": "DdmM3engtGL",
+  "name": "SNOW бежевий з чорним",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "SNOW",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Чоловічий лижний костюм SNOW. Яскравий та стильний комплект для зими. Куртка + штани.",
+  "details": [
+   "Яскравий та стильний комплект для зими",
+   "Куртка + штани",
+   "Мембрана 20 000 — захист від вологи та вітру",
+   "Теплий, комфортний та зручний для активного відпочинку",
+   "Ідеально для лиж, сноуборду та зимових прогулянок",
+   "Є в наявності",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdmM3engtGL_2",
+   "DdmM3engtGL_0",
+   "DdmM3engtGL_1",
+   "DdmM3engtGL_3",
+   "DdmM3engtGL_4",
+   "DdmM3engtGL_5",
+   "DdmM3engtGL_6"
+  ],
+  "date": "2026-09-22",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "super-snow-violet",
+  "source": "DdlUk0sgiPc",
+  "name": "Super Snow фіолетовий",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": "Super Snow",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Жіночий лижний костюм Super Snow. Мембрана 20 000 мм. Захист від вітру та вологи.",
+  "details": [
+   "Мембрана 20 000 мм",
+   "Захист від вітру та вологи",
+   "Теплий та комфортний",
+   "Ідеальний для лиж, сноуборду та зимового відпочинку",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdlUk0sgiPc_0",
+   "DdlUk0sgiPc_1",
+   "DdlUk0sgiPc_2",
+   "DdlUk0sgiPc_3",
+   "DdlUk0sgiPc_4"
+  ],
+  "date": "2026-09-22",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "snow-grey-women",
+  "source": "DdlSENEAvfs",
+  "name": "SNOW сірий жіночий",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": "SNOW",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Жіночий лижний костюм Snow. Мембрана 20 000 мм. Захист від вітру та вологи.",
+  "details": [
+   "Мембрана 20 000 мм",
+   "Захист від вітру та вологи",
+   "Теплий та комфортний",
+   "Ідеальний для лиж, сноуборду та зимового відпочинку",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdlSENEAvfs_0",
+   "DdlSENEAvfs_1",
+   "DdlSENEAvfs_2",
+   "DdlSENEAvfs_3",
+   "DdlSENEAvfs_4"
+  ],
+  "date": "2026-09-22",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "super-snow-navy-white",
+  "source": "DdlOthTggi_",
+  "name": "Super Snow темно-синій з білим",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": "Super Snow",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Жіночий лижний костюм Super Snow. Мембрана 20 000 мм. Захист від вітру та вологи.",
+  "details": [
+   "Мембрана 20 000 мм",
+   "Захист від вітру та вологи",
+   "Теплий та комфортний",
+   "Ідеальний для лиж, сноуборду та зимового відпочинку",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdlOthTggi__0",
+   "DdlOthTggi__1",
+   "DdlOthTggi__2",
+   "DdlOthTggi__3",
+   "DdlOthTggi__4"
+  ],
+  "date": "2026-09-22",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "snow-navy-red",
+  "source": "DdlK5J9Ahnl",
+  "name": "SNOW темно-синій з червоним",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": "SNOW",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Жіночий лижний костюм SNOW. Який виглядає на всі 100%. Стильний, теплий та комфортний — чудовий варіант для лиж, сноуборду та зимового відпочинку.",
+  "details": [
+   "Який виглядає на всі 100%",
+   "Стильний, теплий та комфортний — чудовий варіант для лиж, сноуборду та зимового відпочинку",
+   "Мембрана 20 000 мм",
+   "Куртку та штани можна придбати окремо",
+   "Великий вибір кольорів та моделей"
+  ],
+  "photos": [
+   "DdlK5J9Ahnl_0",
+   "DdlK5J9Ahnl_1",
+   "DdlK5J9Ahnl_2",
+   "DdlK5J9Ahnl_3",
+   "DdlK5J9Ahnl_4"
+  ],
+  "date": "2026-09-22",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "akasaka-pink",
+  "source": "DdkHT0wCO6D",
+  "name": "SNOW AKASAKA рожевий",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": "SNOW AKASAKA",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Жіночий лижний костюм SNOW AKASAKA — максимум комфорту та стилю цієї зими. Мембрана 20 000 мм. Теплий та комфортний.",
+  "details": [
+   "Мембрана 20 000 мм",
+   "Теплий та комфортний",
+   "Захист від снігу, вітру та вологи",
+   "Для лиж, сноуборду та зимового відпочинку",
+   "Продумані функціональні деталі",
+   "Куртку та штани можна придбати окремо",
+   "Великий вибір кольорів та моделей"
+  ],
+  "photos": [
+   "DdkHT0wCO6D_0",
+   "DdkHT0wCO6D_1",
+   "DdkHT0wCO6D_2",
+   "DdkHT0wCO6D_3",
+   "DdkHT0wCO6D_4"
+  ],
+  "date": "2026-09-22",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "akasaka-graphite-turquoise",
+  "source": "DdkDMSEgoFf",
+  "name": "SNOW AKASAKA графіт з бірюзою",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": "SNOW AKASAKA",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Жіночий лижний костюм SNOW AKASAKA — максимум комфорту та стилю цієї зими. Мембрана 20 000 мм. Теплий та комфортний.",
+  "details": [
+   "Мембрана 20 000 мм",
+   "Теплий та комфортний",
+   "Захист від снігу, вітру та вологи",
+   "Для лиж, сноуборду та зимового відпочинку",
+   "Продумані функціональні деталі",
+   "Куртку та штани можна придбати окремо",
+   "Великий вибір кольорів та моделей"
+  ],
+  "photos": [
+   "DdkDMSEgoFf_0",
+   "DdkDMSEgoFf_1",
+   "DdkDMSEgoFf_2",
+   "DdkDMSEgoFf_3",
+   "DdkDMSEgoFf_4",
+   "DdkDMSEgoFf_5"
+  ],
+  "date": "2026-09-21",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "akasaka-sky-navy",
+  "source": "Ddj-su3gjAc",
+  "name": "SNOW AKASAKA блакитний з темно-синім",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": "SNOW AKASAKA",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Жіночий лижний костюм SNOW AKASAKA — максимум комфорту та стилю цієї зими. Мембрана 20 000 мм. Теплий та комфортний.",
+  "details": [
+   "Мембрана 20 000 мм",
+   "Теплий та комфортний",
+   "Захист від снігу, вітру та вологи",
+   "Для лиж, сноуборду та зимового відпочинку",
+   "Продумані функціональні деталі",
+   "Куртку та штани можна придбати окремо",
+   "Великий вибір кольорів та моделей"
+  ],
+  "photos": [
+   "Ddj-su3gjAc_0",
+   "Ddj-su3gjAc_1",
+   "Ddj-su3gjAc_2",
+   "Ddj-su3gjAc_3",
+   "Ddj-su3gjAc_4"
+  ],
+  "date": "2026-09-21",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "akasaka-violet-women",
+  "source": "Ddj5nY4AuM6",
+  "name": "SNOW AKASAKA фіолетовий",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": "SNOW AKASAKA",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Лижний костюм SNOW AKASAKA — стиль та комфорт цієї зими. Стильна тепла куртка. Штани на підтяжках.",
+  "details": [
+   "Стильна тепла куртка",
+   "Штани на підтяжках",
+   "Захист від вітру, снігу та холоду",
+   "Для лиж, сноуборду та зимового відпочинку",
+   "Куртку та штани можна придбати окремо",
+   "Великий вибір моделей та кольорів"
+  ],
+  "photos": [
+   "Ddj5nY4AuM6_0",
+   "Ddj5nY4AuM6_1",
+   "Ddj5nY4AuM6_2",
+   "Ddj5nY4AuM6_3",
+   "Ddj5nY4AuM6_4",
+   "Ddj5nY4AuM6_5"
+  ],
+  "date": "2026-09-21",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "snow-red-lime",
+  "source": "DdjP0WrAmCd",
+  "name": "SNOW червоний і лайм",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "SNOW",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Чоловічий лижний костюм SNOW. Яскравий та стильний комплект для зими. Куртка + штани.",
+  "details": [
+   "Яскравий та стильний комплект для зими",
+   "Куртка + штани",
+   "Мембрана 20 000 — захист від вологи та вітру",
+   "Теплий, комфортний та зручний для активного відпочинку",
+   "Ідеально для лиж, сноуборду та зимових прогулянок",
+   "Є в наявності"
+  ],
+  "photos": [
+   "DdjP0WrAmCd_1",
+   "DdjP0WrAmCd_0",
+   "DdjP0WrAmCd_2",
+   "DdjP0WrAmCd_3",
+   "DdjP0WrAmCd_4",
+   "DdjP0WrAmCd_5"
+  ],
+  "date": "2026-09-21",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "men-anorak-collection",
+  "source": "Ddhdj0jCECo",
+  "name": "Чоловічі анораки — графіт і бежевий",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Чоловічий зимовий лижний костюм. Стильний та теплий костюм для зими й активного відпочинку. Захист від вітру, снігу та вологи.",
+  "details": [
+   "Стильний та теплий костюм для зими й активного відпочинку",
+   "Захист від вітру, снігу та вологи",
+   "Анорак + штани",
+   "Якісний матеріал та продуманий крій",
+   "Ідеально для лиж, сноуборду та зимових прогулянок",
+   "Костюм можна придбати комплектом або окремо — куртку/штани"
+  ],
+  "photos": [
+   "Ddhdj0jCECo_5",
+   "Ddhdj0jCECo_0",
+   "Ddhdj0jCECo_1",
+   "Ddhdj0jCECo_2",
+   "Ddhdj0jCECo_3",
+   "Ddhdj0jCECo_4",
+   "Ddhdj0jCECo_6",
+   "Ddhdj0jCECo_7",
+   "Ddhdj0jCECo_8"
+  ],
+  "date": "2026-09-20",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "snow-anorak-black",
+  "source": "DdhXjeFgl3l",
+  "name": "Анорак SNOW чорний",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "SNOW",
+  "price": null,
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Супер якість. Теплий та комфортний. Мембрана для захисту від вологи й вітру.",
+  "details": [
+   "Супер якість",
+   "Теплий та комфортний",
+   "Мембрана для захисту від вологи й вітру",
+   "Для лиж, сноуборду та зимового відпочинку",
+   "Можна придбати костюмом або окремо — куртку чи штани"
+  ],
+  "photos": [
+   "DdhXjeFgl3l_0",
+   "DdhXjeFgl3l_1",
+   "DdhXjeFgl3l_2",
+   "DdhXjeFgl3l_3",
+   "DdhXjeFgl3l_4"
+  ],
+  "date": "2026-09-20",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "snow-thinsulate-violet",
+  "source": "DdhRvV5gpSw",
+  "name": "SNOW фіолетовий, утеплювач Тінсулейт",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": "SNOW",
+  "price": null,
+  "sizes": [],
+  "anySize": true,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Супер якість. Мембрана 20 000 мм. Утеплювач Thinsulate.",
+  "details": [
+   "Супер якість",
+   "Мембрана 20 000 мм",
+   "Утеплювач Thinsulate",
+   "Ідеальний варіант для лиж, сноуборду та зимового відпочинку",
+   "Стильний, теплий та комфортний костюм для активної зими",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdhRvV5gpSw_0",
+   "DdhRvV5gpSw_1",
+   "DdhRvV5gpSw_2",
+   "DdhRvV5gpSw_3",
+   "DdhRvV5gpSw_4",
+   "DdhRvV5gpSw_5",
+   "DdhRvV5gpSw_6"
+  ],
+  "date": "2026-09-20",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "snow-thinsulate-pink",
+  "source": "DdhOfxRAuOB",
+  "name": "SNOW рожевий з графітом",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": "SNOW",
+  "price": null,
+  "sizes": [],
+  "anySize": true,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Супер якість. Мембрана 20 000 мм. Утеплювач Thinsulate.",
+  "details": [
+   "Супер якість",
+   "Мембрана 20 000 мм",
+   "Утеплювач Thinsulate",
+   "Ідеальний варіант для лиж, сноуборду та зимового відпочинку",
+   "Стильний, теплий та комфортний костюм для активної зими",
+   "Куртку та штани можна придбати окремо"
+  ],
+  "photos": [
+   "DdhOfxRAuOB_0",
+   "DdhOfxRAuOB_1",
+   "DdhOfxRAuOB_2",
+   "DdhOfxRAuOB_3",
+   "DdhOfxRAuOB_4",
+   "DdhOfxRAuOB_5",
+   "DdhOfxRAuOB_6",
+   "DdhOfxRAuOB_7"
+  ],
+  "date": "2026-09-20",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "snow-thinsulate-turquoise",
+  "source": "Ddg7C5Agscr",
+  "name": "SNOW бірюзовий",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": "SNOW",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "anySize": false,
+  "sizeTable": [
+   [
+    "S",
+    {
+     "Довжина": "66",
+     "Плечі": "41",
+     "Півобхват грудей": "49",
+     "Рукав": "62",
+     "Півобхват низу": "51"
+    }
+   ],
+   [
+    "M",
+    {
+     "Довжина": "66",
+     "Плечі": "43",
+     "Півобхват грудей": "52",
+     "Рукав": "63",
+     "Півобхват низу": "53"
+    }
+   ],
+   [
+    "L",
+    {
+     "Довжина": "68",
+     "Плечі": "44",
+     "Півобхват грудей": "53",
+     "Рукав": "65",
+     "Півобхват низу": "55"
+    }
+   ],
+   [
+    "XL",
+    {
+     "Довжина": "69",
+     "Плечі": "45",
+     "Півобхват грудей": "54",
+     "Рукав": "66",
+     "Півобхват низу": "57"
+    }
+   ],
+   [
+    "2XL",
+    {
+     "Довжина": "70",
+     "Плечі": "45",
+     "Півобхват грудей": "55",
+     "Рукав": "67",
+     "Півобхват низу": "59"
+    }
+   ]
+  ],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Супер якість. Мембрана 20 000 мм. Утеплювач Тінсулейт.",
+  "details": [
+   "Супер якість",
+   "Мембрана 20 000 мм",
+   "Утеплювач Тінсулейт",
+   "Для лиж та зимового відпочинку"
+  ],
+  "photos": [
+   "Ddg7C5Agscr_0",
+   "Ddg7C5Agscr_1",
+   "Ddg7C5Agscr_2",
+   "Ddg7C5Agscr_3",
+   "Ddg7C5Agscr_4",
+   "Ddg7C5Agscr_5",
+   "Ddg7C5Agscr_6"
+  ],
+  "date": "2026-09-20",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "snow-thinsulate-sky",
+  "source": "Ddg2PBCgnoJ",
+  "name": "SNOW блакитний з темно-синім",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": "SNOW",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "anySize": false,
+  "sizeTable": [
+   [
+    "S",
+    {
+     "Довжина": "66",
+     "Плечі": "41",
+     "Півобхват грудей": "49",
+     "Рукав": "62",
+     "Півобхват низу": "51"
+    }
+   ],
+   [
+    "M",
+    {
+     "Довжина": "66",
+     "Плечі": "43",
+     "Півобхват грудей": "52",
+     "Рукав": "63",
+     "Півобхват низу": "53"
+    }
+   ],
+   [
+    "L",
+    {
+     "Довжина": "68",
+     "Плечі": "44",
+     "Півобхват грудей": "53",
+     "Рукав": "65",
+     "Півобхват низу": "55"
+    }
+   ],
+   [
+    "XL",
+    {
+     "Довжина": "69",
+     "Плечі": "45",
+     "Півобхват грудей": "54",
+     "Рукав": "66",
+     "Півобхват низу": "57"
+    }
+   ],
+   [
+    "2XL",
+    {
+     "Довжина": "70",
+     "Плечі": "45",
+     "Півобхват грудей": "55",
+     "Рукав": "67",
+     "Півобхват низу": "59"
+    }
+   ]
+  ],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Супер якість. Мембрана 20 000 мм. Утеплювач Тінсулейт.",
+  "details": [
+   "Супер якість",
+   "Мембрана 20 000 мм",
+   "Утеплювач Тінсулейт",
+   "Для лиж та зимового відпочинку"
+  ],
+  "photos": [
+   "Ddg2PBCgnoJ_0",
+   "Ddg2PBCgnoJ_1",
+   "Ddg2PBCgnoJ_2",
+   "Ddg2PBCgnoJ_3",
+   "Ddg2PBCgnoJ_4",
+   "Ddg2PBCgnoJ_5",
+   "Ddg2PBCgnoJ_6",
+   "Ddg2PBCgnoJ_7"
+  ],
+  "date": "2026-09-20",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "snow-thinsulate-navy-fuchsia",
+  "source": "DdgwmtUAg80",
+  "name": "SNOW темно-синій з фуксією",
+  "category": "suits-w",
+  "also": [],
+  "gender": "w",
+  "condition": "new",
+  "brand": "SNOW",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "anySize": false,
+  "sizeTable": [
+   [
+    "S",
+    {
+     "Довжина": "66",
+     "Плечі": "41",
+     "Півобхват грудей": "49",
+     "Рукав": "62",
+     "Півобхват низу": "51"
+    }
+   ],
+   [
+    "M",
+    {
+     "Довжина": "66",
+     "Плечі": "43",
+     "Півобхват грудей": "52",
+     "Рукав": "63",
+     "Півобхват низу": "53"
+    }
+   ],
+   [
+    "L",
+    {
+     "Довжина": "68",
+     "Плечі": "44",
+     "Півобхват грудей": "53",
+     "Рукав": "65",
+     "Півобхват низу": "55"
+    }
+   ],
+   [
+    "XL",
+    {
+     "Довжина": "69",
+     "Плечі": "45",
+     "Півобхват грудей": "54",
+     "Рукав": "66",
+     "Півобхват низу": "57"
+    }
+   ],
+   [
+    "2XL",
+    {
+     "Довжина": "70",
+     "Плечі": "45",
+     "Півобхват грудей": "55",
+     "Рукав": "67",
+     "Півобхват низу": "59"
+    }
+   ]
+  ],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Супер якість. Мембрана 20 000 мм. Утеплювач Тінсулейт.",
+  "details": [
+   "Супер якість",
+   "Мембрана 20 000 мм",
+   "Утеплювач Тінсулейт",
+   "Для лиж та зимового відпочинку"
+  ],
+  "photos": [
+   "DdgwmtUAg80_0",
+   "DdgwmtUAg80_1",
+   "DdgwmtUAg80_2",
+   "DdgwmtUAg80_3",
+   "DdgwmtUAg80_4",
+   "DdgwmtUAg80_5"
+  ],
+  "date": "2026-09-20",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "akasaka-lime-beige",
+  "source": "Ddb70AdgmUE",
+  "name": "SNOW AKASAKA лайм і бежевий",
+  "category": "suits-m",
+  "also": [
+   "suits-w"
+  ],
+  "gender": "u",
+  "condition": "new",
+  "brand": "SNOW AKASAKA",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стильний лижний костюм для зими та активного відпочинку. Теплий водонепроникний зручний. Куртка та штани можна придбати окремо.",
+  "details": [
+   "Стильний лижний костюм для зими та активного відпочинку",
+   "Теплий водонепроникний зручний",
+   "Куртка та штани можна придбати окремо"
+  ],
+  "photos": [
+   "Ddb70AdgmUE_2",
+   "Ddb70AdgmUE_0",
+   "Ddb70AdgmUE_1",
+   "Ddb70AdgmUE_3",
+   "Ddb70AdgmUE_4",
+   "Ddb70AdgmUE_5"
+  ],
+  "date": "2026-09-18",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "audsa-yellow-black",
+  "source": "Dda9SU0iEvn",
+  "name": "AUDSA жовтий і чорний",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "AUDSA",
+  "price": null,
+  "sizes": [],
+  "anySize": true,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Лижні костюми AUDSA. Теплі, зручні та стильні — саме для зимового відпочинку. Куртка + штани.",
+  "details": [
+   "Теплі, зручні та стильні — саме для зимового відпочинку",
+   "Куртка + штани",
+   "Можна придбати окремо"
+  ],
+  "photos": [
+   "Dda9SU0iEvn_2",
+   "Dda9SU0iEvn_0",
+   "Dda9SU0iEvn_1",
+   "Dda9SU0iEvn_3",
+   "Dda9SU0iEvn_4"
+  ],
+  "date": "2026-09-18",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "audsa-blue-black-white",
+  "source": "DdZqrk-CCx2",
+  "name": "AUDSA синій і чорно-білий",
+  "category": "suits-m",
+  "also": [],
+  "gender": "m",
+  "condition": "new",
+  "brand": "AUDSA",
+  "price": null,
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Гірськолижні куртки та костюми Audsa. Стильно тепло комфортно. Модель у 2 кольорах.",
+  "details": [
+   "Стильно тепло комфортно",
+   "Модель у 2 кольорах"
+  ],
+  "photos": [
+   "DdZqrk-CCx2_1",
+   "DdZqrk-CCx2_0",
+   "DdZqrk-CCx2_2",
+   "DdZqrk-CCx2_3",
+   "DdZqrk-CCx2_4",
+   "DdZqrk-CCx2_5",
+   "DdZqrk-CCx2_6",
+   "DdZqrk-CCx2_7",
+   "DdZqrk-CCx2_8"
+  ],
+  "date": "2026-09-17",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "goggles",
+  "source": "DdjkSmPCXMO",
+  "name": "Лижні окуляри",
+  "category": "acc",
+  "also": [],
+  "gender": "u",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стильний дизайн. Яскраві дзеркальні лінзи. Захист від UV та вітру.",
+  "details": [
+   "Стильний дизайн",
+   "Яскраві дзеркальні лінзи",
+   "Захист від UV та вітру",
+   "Не запотівають",
+   "Для лиж та сноуборду",
+   "Великий вибір кольорів"
+  ],
+  "photos": [
+   "DdjkSmPCXMO_0"
+  ],
+  "date": "2026-09-21",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "thermal-ale",
+  "source": "DdjjhG4iosr",
+  "name": "Термобілизна ALE EDITION",
+  "category": "acc",
+  "also": [],
+  "gender": "u",
+  "condition": "new",
+  "brand": "ALE EDITION",
+  "price": null,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Жіноча та чоловіча. Чорна та біла. Тепла зручна еластична.",
+  "details": [
+   "Жіноча та чоловіча",
+   "Чорна та біла",
+   "Тепла зручна еластична",
+   "М’який фліс всередині",
+   "Для зими, спорту та активного відпочинку"
+  ],
+  "photos": [
+   "DdjjhG4iosr_0"
+  ],
+  "date": "2026-09-21",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "balaclava-kota",
+  "source": "Ddb15D-iqO7",
+  "name": "Термобалаклава KOTA",
+  "category": "acc",
+  "also": [],
+  "gender": "u",
+  "condition": "new",
+  "brand": "KOTA",
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Тепла та комфортна. Захищає голову, шию та обличчя від холоду й вітру. Для лиж, сноуборду, спорту та активного відпочинку.",
+  "details": [
+   "Тепла та комфортна",
+   "Захищає голову, шию та обличчя від холоду й вітру",
+   "Для лиж, сноуборду, спорту та активного відпочинку",
+   "Чорний колір"
+  ],
+  "photos": [
+   "Ddb15D-iqO7_0"
+  ],
+  "date": "2026-09-18",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "thermal-socks",
+  "source": "Ddb0xx7iYZY",
+  "name": "Термошкарпетки",
+  "category": "acc",
+  "also": [],
+  "gender": "u",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Теплі та комфортні — чудово для холодної погоди. Зберігають тепло та захищають ноги від холоду. Ідеальні для зими, лиж, активного відпочинку та щоденного носіння.",
+  "details": [
+   "Зберігають тепло та захищають ноги від холоду",
+   "Ідеальні для зими, лиж, активного відпочинку та щоденного носіння",
+   "М’які, зручні, добре сидять на нозі",
+   "Тепло вашим ногам у будь-яку погоду"
+  ],
+  "photos": [
+   "Ddb0xx7iYZY_0"
+  ],
+  "date": "2026-09-18",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "beanies",
+  "source": "DelXwHMIpBw",
+  "name": "Шапочки для жінок і чоловіків",
+  "category": "acc",
+  "also": [],
+  "gender": "u",
+  "condition": "new",
+  "brand": null,
+  "price": null,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Стильні шапочки для жінок і чоловіків. Є моделі у спортивному та класичному стилі. М’які, затишні й такі симпатичні, що хочеться носити щодня.",
+  "details": [
+   "Є моделі у спортивному та класичному стилі",
+   "М’які, затишні й такі симпатичні, що хочеться носити щодня",
+   "Різні кольори"
+  ],
+  "photos": [
+   "DelXwHMIpBw_0"
+  ],
+  "date": "2026-10-17",
+  "isNew": true,
+  "hit": false
+ },
+ {
+  "slug": "mask-goggles",
+  "source": "DS3SG7PjNt_",
+  "name": "Маска для обличчя з лижними окулярами",
+  "category": "acc",
+  "also": [],
+  "gender": "u",
+  "condition": "new",
+  "brand": null,
+  "price": 799,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Чорна маска для обличчя з лижними окулярами. Надійний захист під час катання. Захищає від вітру та снігу.",
+  "details": [
+   "Надійний захист під час катання",
+   "Захищає від вітру та снігу",
+   "Комфортна для лиж і сноуборду",
+   "Стильний вигляд + практичність"
+  ],
+  "photos": [
+   "DS3SG7PjNt__0",
+   "DS3SG7PjNt__1",
+   "DS3SG7PjNt__2"
+  ],
+  "date": "2025-12-30",
+  "isNew": false,
+  "hit": false
+ },
+ {
+  "slug": "ski-gloves",
+  "source": "DS3PPsuDGlT",
+  "name": "Гірськолижні рукавички",
+  "category": "acc",
+  "also": [],
+  "gender": "u",
+  "condition": "new",
+  "brand": null,
+  "price": 750,
+  "sizes": [],
+  "anySize": false,
+  "sizeTable": [],
+  "measure": {
+   "jacket": [],
+   "pants": []
+  },
+  "lead": "Для жінок і чоловіків. Зручні та дуже теплі. Ідеальний вибір для зимового катання.",
+  "details": [
+   "Для жінок і чоловіків",
+   "Зручні та дуже теплі",
+   "Ідеальний вибір для зимового катання"
+  ],
+  "photos": [
+   "DS3PPsuDGlT_0",
+   "DS3PPsuDGlT_1",
+   "DS3PPsuDGlT_2",
+   "DS3PPsuDGlT_3",
+   "DS3PPsuDGlT_4",
+   "DS3PPsuDGlT_5",
+   "DS3PPsuDGlT_6"
+  ],
+  "date": "2025-12-29",
+  "isNew": false,
+  "hit": true
+ }
+]
